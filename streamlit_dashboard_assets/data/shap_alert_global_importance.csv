@@ -1,0 +1,126 @@
+model,feature,mean_abs_shap,feature_readable
+LightGBM_Tuned_Alert,monthly_dengue_cases_lag1,0.39244797320759434,Dengue cases last month
+LightGBM_Tuned_Alert,month_cos,0.17040929965360074,Seasonality cosine
+LightGBM_Tuned_Alert,pop_count_total_city,0.13076757511134104,City population
+LightGBM_Tuned_Alert,spi6_mean_lag3,0.104045248617179,Spi6 Mean Lag3
+LightGBM_Tuned_Alert,rwi_min_city,0.08181296056892536,Rwi Min City
+LightGBM_Tuned_Alert,rainfall_mean_lag3,0.07618531990356452,Rainfall Mean Lag3
+LightGBM_Tuned_Alert,rainfall_x_flood_hazard,0.07590058011500628,Rainfall × flood hazard
+LightGBM_Tuned_Alert,rainfall_mean,0.0749554433616376,Average rainfall
+LightGBM_Tuned_Alert,spi6_mean_lag2,0.07463756401165328,Spi6 Mean Lag2
+LightGBM_Tuned_Alert,monthly_dengue_cases_roll3_std,0.07181908842666748,3-month dengue variability
+LightGBM_Tuned_Alert,spi3_mean,0.06937287023779647,3-month rainfall anomaly index
+LightGBM_Tuned_Alert,tmin_mean_lag1,0.062209569765854324,Tmin Mean Lag1
+LightGBM_Tuned_Alert,monthly_dengue_cases_roll3_mean,0.06172931478250638,3-month average dengue cases
+LightGBM_Tuned_Alert,pr_norm_mean,0.056657125057261636,Normalized rainfall
+LightGBM_Tuned_Alert,tave_mean_roll3_std,0.055757970854099954,Tave Mean Roll3 Std
+LightGBM_Tuned_Alert,pnp_mean_lag3,0.05458710653924548,Pnp Mean Lag3
+LightGBM_Tuned_Alert,rh_mean_roll3_mean,0.054200352780362886,Rh Mean Roll3 Mean
+LightGBM_Tuned_Alert,spi6_mean_lag1,0.05364849279295609,Spi6 Mean Lag1
+LightGBM_Tuned_Alert,google_bldgs_count_city,0.05161547685702361,Google Bldgs Count City
+LightGBM_Tuned_Alert,solar_rad_mean,0.05106074959077109,Solar Rad Mean
+LightGBM_Tuned_Alert,month,0.049489145314555734,Month
+LightGBM_Tuned_Alert,rainfall_x_tave,0.045167885616581825,Rainfall × average temperature
+LightGBM_Tuned_Alert,spi3_mean_lag2,0.04255248882369187,Spi3 Mean Lag2
+LightGBM_Tuned_Alert,monthly_dengue_cases_lag3,0.04226929017142859,Dengue cases 3 months ago
+LightGBM_Tuned_Alert,tmin_mean,0.041285254396742375,Minimum temperature
+LightGBM_Tuned_Alert,monthly_dengue_cases_lag2,0.04125140470255051,Dengue cases 2 months ago
+LightGBM_Tuned_Alert,heat_index_mean,0.03954185609986829,Average heat index
+LightGBM_Tuned_Alert,tave_mean_roll3_mean,0.037974485871568035,Tave Mean Roll3 Mean
+LightGBM_Tuned_Alert,month_sin,0.036631001475033606,Seasonality sine
+LightGBM_Tuned_Alert,ndvi_mean_lag3,0.03653737763343116,Vegetation index 3 months ago
+LightGBM_Tuned_Alert,heat_index_mean_roll3_mean,0.03641414493853193,Heat Index Mean Roll3 Mean
+LightGBM_Tuned_Alert,tmax_mean,0.034501212812825074,Maximum temperature
+LightGBM_Tuned_Alert,heat_index_mean_roll3_std,0.03407308077224696,Heat Index Mean Roll3 Std
+LightGBM_Tuned_Alert,ndvi_mean_roll3_mean,0.03375573514550468,Ndvi Mean Roll3 Mean
+LightGBM_Tuned_Alert,rh_mean_lag1,0.03350344974260056,Humidity last month
+LightGBM_Tuned_Alert,rainfall_x_pop_density,0.0325620656846944,Rainfall × population density
+LightGBM_Tuned_Alert,ndvi_max,0.030803383127949956,Ndvi Max
+LightGBM_Tuned_Alert,rh_mean,0.030708598494421646,Relative humidity
+LightGBM_Tuned_Alert,ndvi_mean,0.030417009129013798,Average vegetation index
+LightGBM_Tuned_Alert,tmin_mean_lag2,0.030054267125800015,Tmin Mean Lag2
+LightGBM_Tuned_Alert,tmax_mean_lag3,0.02932850319294959,Tmax Mean Lag3
+LightGBM_Tuned_Alert,rwi_std_city,0.029310323354875264,Rwi Std City
+LightGBM_Tuned_Alert,rwi_mean_city,0.028808085154758425,Relative wealth index
+LightGBM_Tuned_Alert,tave_mean_lag2,0.028742044189073168,Tave Mean Lag2
+LightGBM_Tuned_Alert,tmax_mean_lag2,0.02853836345135924,Tmax Mean Lag2
+LightGBM_Tuned_Alert,rh_mean_roll3_std,0.028342814031814906,Rh Mean Roll3 Std
+LightGBM_Tuned_Alert,rainfall_total_lag3,0.027943724350759484,Rainfall 3 months ago
+LightGBM_Tuned_Alert,tmax_mean_lag1,0.02785925092795862,Tmax Mean Lag1
+LightGBM_Tuned_Alert,rwi_max_city,0.02712917862189022,Rwi Max City
+LightGBM_Tuned_Alert,rainfall_total_roll3_mean,0.026044155188506668,3-month average rainfall
+LightGBM_Tuned_Alert,tave_mean,0.023077604961863174,Average temperature
+LightGBM_Tuned_Alert,google_bldgs_area_total_city,0.02283012247150559,Google Bldgs Area Total City
+LightGBM_Tuned_Alert,rainfall_total_lag1,0.02276638530585251,Rainfall last month
+LightGBM_Tuned_Alert,ndvi_mean_lag2,0.02198582478414463,Vegetation index 2 months ago
+LightGBM_Tuned_Alert,tave_mean_lag1,0.02127350774151789,Tave Mean Lag1
+LightGBM_Tuned_Alert,rainfall_x_rh,0.021251928580536126,Rainfall × relative humidity
+LightGBM_Tuned_Alert,spi6_mean,0.021250504599220333,6-month rainfall anomaly index
+LightGBM_Tuned_Alert,rainfall_mean_lag2,0.020858937518856303,Rainfall Mean Lag2
+LightGBM_Tuned_Alert,rh_mean_lag3,0.01899839296641413,Humidity 3 months ago
+LightGBM_Tuned_Alert,ndvi_min,0.018729409942513646,Ndvi Min
+LightGBM_Tuned_Alert,pnp_mean,0.01796851251743758,Percent normal precipitation
+LightGBM_Tuned_Alert,uv_rad_mean,0.017602641463206146,Uv Rad Mean
+LightGBM_Tuned_Alert,rainfall_total,0.017570729768372404,Monthly rainfall total
+LightGBM_Tuned_Alert,heat_index_mean_lag1,0.017489317980175584,Heat Index Mean Lag1
+LightGBM_Tuned_Alert,rwi_median_city,0.017147882663870833,Rwi Median City
+LightGBM_Tuned_Alert,heat_index_mean_lag2,0.016153590495144216,Heat Index Mean Lag2
+LightGBM_Tuned_Alert,spi3_mean_lag1,0.015961814960077803,Spi3 Mean Lag1
+LightGBM_Tuned_Alert,rainfall_total_lag2,0.015608289487660678,Rainfall 2 months ago
+LightGBM_Tuned_Alert,pnp_mean_lag1,0.01396947912116176,Pnp Mean Lag1
+LightGBM_Tuned_Alert,pnp_mean_lag2,0.013796733286641138,Pnp Mean Lag2
+LightGBM_Tuned_Alert,rainfall_mean_roll3_mean,0.013357857269829507,Rainfall Mean Roll3 Mean
+LightGBM_Tuned_Alert,spi3_mean_lag3,0.013319643711695509,Spi3 Mean Lag3
+LightGBM_Tuned_Alert,heat_index_mean_lag3,0.011710163361625692,Heat Index Mean Lag3
+LightGBM_Tuned_Alert,nighttime_lights_mean_city,0.01091849414029184,Nighttime lights
+LightGBM_Tuned_Alert,wind_speed_mean,0.010324460288101274,Wind Speed Mean
+LightGBM_Tuned_Alert,rainfall_mean_lag1,0.009527888347191421,Rainfall Mean Lag1
+LightGBM_Tuned_Alert,ndvi_mean_lag1,0.00947791173250441,Vegetation index last month
+LightGBM_Tuned_Alert,rh_mean_lag2,0.009457675970075434,Humidity 2 months ago
+LightGBM_Tuned_Alert,rainfall_total_roll3_std,0.009328154843590937,Rainfall Total Roll3 Std
+LightGBM_Tuned_Alert,tave_mean_lag3,0.008992521881481762,Tave Mean Lag3
+LightGBM_Tuned_Alert,barangay_count,0.00829623437224173,Barangay Count
+LightGBM_Tuned_Alert,nighttime_lights_median_city,0.007613749214722365,Nighttime Lights Median City
+LightGBM_Tuned_Alert,ndvi_mean_roll3_std,0.007461083554358139,Ndvi Mean Roll3 Std
+LightGBM_Tuned_Alert,tmin_mean_lag3,0.006964611124195272,Tmin Mean Lag3
+LightGBM_Tuned_Alert,nighttime_lights_std_city,0.006718364140327129,Nighttime Lights Std City
+LightGBM_Tuned_Alert,pct_area_shrubland,0.005167967934791575,Percent Area Shrubland
+LightGBM_Tuned_Alert,pop_density_stdev_city,0.004936530674935017,Pop Density Stdev City
+LightGBM_Tuned_Alert,rainfall_mean_roll3_std,0.00493614239790664,Rainfall Mean Roll3 Std
+LightGBM_Tuned_Alert,climate_days_count,0.003908183954588947,Climate Days Count
+LightGBM_Tuned_Alert,pct_area_flood_hazard_25yr_med,0.0035158856780216356,Percent Area Flood Hazard 25Yr Med
+LightGBM_Tuned_Alert,barangays_reported_mean,0.0035019661281101423,Barangays Reported Mean
+LightGBM_Tuned_Alert,ndvi_median,0.00297984903120891,Ndvi Median
+LightGBM_Tuned_Alert,google_bldgs_area_mean_city,0.0026994374757860467,Google Bldgs Area Mean City
+LightGBM_Tuned_Alert,pct_area_flood_hazard_5yr_med,0.002339675412844031,Percent Area Flood Hazard 5Yr Med
+LightGBM_Tuned_Alert,is_wet_season,0.0018341217090235337,Wet season indicator
+LightGBM_Tuned_Alert,pop_density_median_city,0.001788747196987712,Pop Density Median City
+LightGBM_Tuned_Alert,pct_area_flood_hazard_100yr_med,0.0017866780369686635,Percent Area Flood Hazard 100Yr Med
+LightGBM_Tuned_Alert,google_bldgs_count_100_200_sqm_city,0.001457384139541324,Google Bldgs Count 100 200 Sqm City
+LightGBM_Tuned_Alert,pop_density_mean_city,0.0013904757310933408,Population density
+LightGBM_Tuned_Alert,google_bldgs_count_lt100_sqm_city,0.0013298526545875656,Google Bldgs Count Lt100 Sqm City
+LightGBM_Tuned_Alert,is_dry_season,0.0012928655719878232,Dry season indicator
+LightGBM_Tuned_Alert,nighttime_lights_max_city,0.0012657516362494993,Nighttime Lights Max City
+LightGBM_Tuned_Alert,pct_area_cropland,0.000949290938317289,Percent Area Cropland
+LightGBM_Tuned_Alert,google_bldgs_count_gt_200_sqm_city,0.0009362301810955117,Google Bldgs Count Gt 200 Sqm City
+LightGBM_Tuned_Alert,pct_area_tree_cover,0.00048168547717444853,Percent Area Tree Cover
+LightGBM_Tuned_Alert,pct_area_herbaceous_wetland,0.0004694166707406077,Percent Area Herbaceous Wetland
+LightGBM_Tuned_Alert,pct_area_flood_hazard_100yr_high,0.0002690430471052396,Percent Area Flood Hazard 100Yr High
+LightGBM_Tuned_Alert,pct_area_landslide_hazard_low,0.0001652555258627004,Percent Area Landslide Hazard Low
+LightGBM_Tuned_Alert,pct_area_bare_sparse_vegetation,5.549782250468096e-05,Percent Area Bare Sparse Vegetation
+LightGBM_Tuned_Alert,pct_area_landslide_hazard_med,1.879779784939818e-05,Percent Area Landslide Hazard Med
+LightGBM_Tuned_Alert,pct_area_landslide_hazard_high,0.0,Percent Area Landslide Hazard High
+LightGBM_Tuned_Alert,pct_area_mangroves,0.0,Percent Area Mangroves
+LightGBM_Tuned_Alert,pct_area_grassland,0.0,Percent Area Grassland
+LightGBM_Tuned_Alert,pct_area_flood_hazard_100yr_low,0.0,Percent Area Flood Hazard 100Yr Low
+LightGBM_Tuned_Alert,pct_area_flood_hazard_25yr_high,0.0,Percent Area Flood Hazard 25Yr High
+LightGBM_Tuned_Alert,pct_area_flood_hazard_5yr_low,0.0,Percent Area Flood Hazard 5Yr Low
+LightGBM_Tuned_Alert,pct_area_flood_hazard_5yr_high,0.0,Percent Area Flood Hazard 5Yr High
+LightGBM_Tuned_Alert,pct_area_builtup,0.0,Percent Area Builtup
+LightGBM_Tuned_Alert,flood_hazard_composite,0.0,Flood hazard composite
+LightGBM_Tuned_Alert,city_total_area,0.0,City Total Area
+LightGBM_Tuned_Alert,dengue_weeks_reported,0.0,Dengue Weeks Reported
+LightGBM_Tuned_Alert,google_bldgs_density_city,0.0,Building density
+LightGBM_Tuned_Alert,google_bldgs_pct_built_up_area_city,0.0,Built-up area percentage
+LightGBM_Tuned_Alert,pct_area_flood_hazard_25yr_low,0.0,Percent Area Flood Hazard 25Yr Low
+LightGBM_Tuned_Alert,pct_area_permanent_water_bodies,0.0,Percent Area Permanent Water Bodies

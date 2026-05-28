@@ -1,0 +1,118 @@
+model,feature,mean_abs_shap,feature_readable
+XGBoost_Tuned_Standard,monthly_dengue_cases_lag1,0.28669462,Dengue cases last month
+XGBoost_Tuned_Standard,month_cos,0.13277312,Seasonality cosine
+XGBoost_Tuned_Standard,pop_count_total_city,0.08983404,City population
+XGBoost_Tuned_Standard,pr_norm_mean,0.08971396,Normalized rainfall
+XGBoost_Tuned_Standard,spi6_mean_lag3,0.07345646,Spi6 Mean Lag3
+XGBoost_Tuned_Standard,monthly_dengue_cases_roll3_std,0.07111901,3-month dengue variability
+XGBoost_Tuned_Standard,month,0.06335124,Month
+XGBoost_Tuned_Standard,rainfall_mean_lag3,0.06098138,Rainfall Mean Lag3
+XGBoost_Tuned_Standard,spi3_mean,0.054680645,3-month rainfall anomaly index
+XGBoost_Tuned_Standard,google_bldgs_count_city,0.05458342,Google Bldgs Count City
+XGBoost_Tuned_Standard,spi6_mean_lag2,0.049457345,Spi6 Mean Lag2
+XGBoost_Tuned_Standard,rainfall_x_flood_hazard,0.049365398,Rainfall × flood hazard
+XGBoost_Tuned_Standard,spi6_mean_lag1,0.04164644,Spi6 Mean Lag1
+XGBoost_Tuned_Standard,tave_mean_roll3_std,0.04148723,Tave Mean Roll3 Std
+XGBoost_Tuned_Standard,monthly_dengue_cases_roll3_mean,0.040785957,3-month average dengue cases
+XGBoost_Tuned_Standard,rainfall_mean,0.039212063,Average rainfall
+XGBoost_Tuned_Standard,rh_mean_roll3_mean,0.035695825,Rh Mean Roll3 Mean
+XGBoost_Tuned_Standard,heat_index_mean_roll3_std,0.035224643,Heat Index Mean Roll3 Std
+XGBoost_Tuned_Standard,spi3_mean_lag2,0.03491173,Spi3 Mean Lag2
+XGBoost_Tuned_Standard,month_sin,0.028941886,Seasonality sine
+XGBoost_Tuned_Standard,heat_index_mean_roll3_mean,0.02877256,Heat Index Mean Roll3 Mean
+XGBoost_Tuned_Standard,tmin_mean_lag1,0.027685856,Tmin Mean Lag1
+XGBoost_Tuned_Standard,ndvi_max,0.027597234,Ndvi Max
+XGBoost_Tuned_Standard,rwi_min_city,0.02692143,Rwi Min City
+XGBoost_Tuned_Standard,rh_mean,0.026547508,Relative humidity
+XGBoost_Tuned_Standard,tmin_mean,0.02554789,Minimum temperature
+XGBoost_Tuned_Standard,pnp_mean_lag3,0.024954759,Pnp Mean Lag3
+XGBoost_Tuned_Standard,rh_mean_lag3,0.024766905,Humidity 3 months ago
+XGBoost_Tuned_Standard,tmax_mean_lag3,0.023847967,Tmax Mean Lag3
+XGBoost_Tuned_Standard,rh_mean_roll3_std,0.023343125,Rh Mean Roll3 Std
+XGBoost_Tuned_Standard,rainfall_x_tave,0.022838375,Rainfall × average temperature
+XGBoost_Tuned_Standard,tmax_mean_lag2,0.02104176,Tmax Mean Lag2
+XGBoost_Tuned_Standard,tmin_mean_lag2,0.020732863,Tmin Mean Lag2
+XGBoost_Tuned_Standard,tave_mean_roll3_mean,0.020322638,Tave Mean Roll3 Mean
+XGBoost_Tuned_Standard,rainfall_total_lag1,0.020184148,Rainfall last month
+XGBoost_Tuned_Standard,monthly_dengue_cases_lag2,0.019935597,Dengue cases 2 months ago
+XGBoost_Tuned_Standard,rwi_std_city,0.019744905,Rwi Std City
+XGBoost_Tuned_Standard,heat_index_mean_lag1,0.018704822,Heat Index Mean Lag1
+XGBoost_Tuned_Standard,tmax_mean,0.0181674,Maximum temperature
+XGBoost_Tuned_Standard,rainfall_x_rh,0.01813571,Rainfall × relative humidity
+XGBoost_Tuned_Standard,google_bldgs_area_total_city,0.017866133,Google Bldgs Area Total City
+XGBoost_Tuned_Standard,heat_index_mean_lag2,0.017581785,Heat Index Mean Lag2
+XGBoost_Tuned_Standard,heat_index_mean,0.017470034,Average heat index
+XGBoost_Tuned_Standard,rwi_mean_city,0.01640371,Relative wealth index
+XGBoost_Tuned_Standard,ndvi_mean_lag3,0.016165996,Vegetation index 3 months ago
+XGBoost_Tuned_Standard,pnp_mean,0.015541203,Percent normal precipitation
+XGBoost_Tuned_Standard,rainfall_total_lag3,0.0155315,Rainfall 3 months ago
+XGBoost_Tuned_Standard,ndvi_mean_roll3_mean,0.015095681,Ndvi Mean Roll3 Mean
+XGBoost_Tuned_Standard,rwi_max_city,0.013443898,Rwi Max City
+XGBoost_Tuned_Standard,tave_mean_lag2,0.013008901,Tave Mean Lag2
+XGBoost_Tuned_Standard,spi6_mean,0.013001998,6-month rainfall anomaly index
+XGBoost_Tuned_Standard,ndvi_mean,0.012166136,Average vegetation index
+XGBoost_Tuned_Standard,monthly_dengue_cases_lag3,0.011981822,Dengue cases 3 months ago
+XGBoost_Tuned_Standard,tave_mean_lag1,0.0116151795,Tave Mean Lag1
+XGBoost_Tuned_Standard,rwi_median_city,0.011554014,Rwi Median City
+XGBoost_Tuned_Standard,rainfall_total_roll3_mean,0.011450246,3-month average rainfall
+XGBoost_Tuned_Standard,rainfall_mean_lag2,0.009933448,Rainfall Mean Lag2
+XGBoost_Tuned_Standard,rainfall_total_lag2,0.009680466,Rainfall 2 months ago
+XGBoost_Tuned_Standard,ndvi_mean_lag1,0.0094690425,Vegetation index last month
+XGBoost_Tuned_Standard,rainfall_x_pop_density,0.00855719,Rainfall × population density
+XGBoost_Tuned_Standard,ndvi_min,0.008514766,Ndvi Min
+XGBoost_Tuned_Standard,pnp_mean_lag1,0.00795707,Pnp Mean Lag1
+XGBoost_Tuned_Standard,spi3_mean_lag1,0.007235504,Spi3 Mean Lag1
+XGBoost_Tuned_Standard,rainfall_mean_roll3_std,0.007174215,Rainfall Mean Roll3 Std
+XGBoost_Tuned_Standard,rh_mean_lag1,0.0071087475,Humidity last month
+XGBoost_Tuned_Standard,ndvi_mean_lag2,0.0070769,Vegetation index 2 months ago
+XGBoost_Tuned_Standard,rainfall_total,0.007058514,Monthly rainfall total
+XGBoost_Tuned_Standard,ndvi_mean_roll3_std,0.00615097,Ndvi Mean Roll3 Std
+XGBoost_Tuned_Standard,rainfall_mean_roll3_mean,0.00608824,Rainfall Mean Roll3 Mean
+XGBoost_Tuned_Standard,spi3_mean_lag3,0.0053146,Spi3 Mean Lag3
+XGBoost_Tuned_Standard,pct_area_shrubland,0.005307045,Percent Area Shrubland
+XGBoost_Tuned_Standard,rainfall_total_roll3_std,0.0052450285,Rainfall Total Roll3 Std
+XGBoost_Tuned_Standard,tmin_mean_lag3,0.004683483,Tmin Mean Lag3
+XGBoost_Tuned_Standard,rh_mean_lag2,0.0046423418,Humidity 2 months ago
+XGBoost_Tuned_Standard,ndvi_median,0.0044741645,Ndvi Median
+XGBoost_Tuned_Standard,pnp_mean_lag2,0.0043836245,Pnp Mean Lag2
+XGBoost_Tuned_Standard,rainfall_mean_lag1,0.0040374356,Rainfall Mean Lag1
+XGBoost_Tuned_Standard,tave_mean,0.0035233928,Average temperature
+XGBoost_Tuned_Standard,heat_index_mean_lag3,0.003505781,Heat Index Mean Lag3
+XGBoost_Tuned_Standard,pct_area_mangroves,0.0026066704,Percent Area Mangroves
+XGBoost_Tuned_Standard,nighttime_lights_std_city,0.002556752,Nighttime Lights Std City
+XGBoost_Tuned_Standard,tmax_mean_lag1,0.0023196612,Tmax Mean Lag1
+XGBoost_Tuned_Standard,nighttime_lights_mean_city,0.0023029323,Nighttime lights
+XGBoost_Tuned_Standard,tave_mean_lag3,0.0018310263,Tave Mean Lag3
+XGBoost_Tuned_Standard,pct_area_flood_hazard_5yr_med,0.0017573534,Percent Area Flood Hazard 5Yr Med
+XGBoost_Tuned_Standard,pct_area_herbaceous_wetland,0.0013721586,Percent Area Herbaceous Wetland
+XGBoost_Tuned_Standard,google_bldgs_count_gt_200_sqm_city,0.0012473372,Google Bldgs Count Gt 200 Sqm City
+XGBoost_Tuned_Standard,google_bldgs_count_100_200_sqm_city,0.0009953423,Google Bldgs Count 100 200 Sqm City
+XGBoost_Tuned_Standard,google_bldgs_count_lt100_sqm_city,0.0008980224,Google Bldgs Count Lt100 Sqm City
+XGBoost_Tuned_Standard,pop_density_stdev_city,0.000895947,Pop Density Stdev City
+XGBoost_Tuned_Standard,pop_density_mean_city,0.0008335659,Population density
+XGBoost_Tuned_Standard,pct_area_flood_hazard_100yr_med,0.0007127952,Percent Area Flood Hazard 100Yr Med
+XGBoost_Tuned_Standard,google_bldgs_area_mean_city,0.00069901394,Google Bldgs Area Mean City
+XGBoost_Tuned_Standard,nighttime_lights_median_city,0.00069882,Nighttime Lights Median City
+XGBoost_Tuned_Standard,pct_area_cropland,0.00067439064,Percent Area Cropland
+XGBoost_Tuned_Standard,pop_density_median_city,0.00059232494,Pop Density Median City
+XGBoost_Tuned_Standard,pct_area_permanent_water_bodies,0.0005864583,Percent Area Permanent Water Bodies
+XGBoost_Tuned_Standard,google_bldgs_pct_built_up_area_city,0.000545718,Built-up area percentage
+XGBoost_Tuned_Standard,pct_area_flood_hazard_25yr_med,0.00049220776,Percent Area Flood Hazard 25Yr Med
+XGBoost_Tuned_Standard,pct_area_flood_hazard_25yr_low,0.0004801863,Percent Area Flood Hazard 25Yr Low
+XGBoost_Tuned_Standard,pct_area_bare_sparse_vegetation,0.00042612385,Percent Area Bare Sparse Vegetation
+XGBoost_Tuned_Standard,nighttime_lights_max_city,0.00020864018,Nighttime Lights Max City
+XGBoost_Tuned_Standard,is_dry_season,0.00015628897,Dry season indicator
+XGBoost_Tuned_Standard,is_wet_season,0.00014825819,Wet season indicator
+XGBoost_Tuned_Standard,pct_area_flood_hazard_25yr_high,0.00010038443,Percent Area Flood Hazard 25Yr High
+XGBoost_Tuned_Standard,pct_area_landslide_hazard_high,0.0,Percent Area Landslide Hazard High
+XGBoost_Tuned_Standard,pct_area_builtup,0.0,Percent Area Builtup
+XGBoost_Tuned_Standard,pct_area_flood_hazard_100yr_high,0.0,Percent Area Flood Hazard 100Yr High
+XGBoost_Tuned_Standard,google_bldgs_density_city,0.0,Building density
+XGBoost_Tuned_Standard,flood_hazard_composite,0.0,Flood hazard composite
+XGBoost_Tuned_Standard,pct_area_grassland,0.0,Percent Area Grassland
+XGBoost_Tuned_Standard,pct_area_flood_hazard_5yr_high,0.0,Percent Area Flood Hazard 5Yr High
+XGBoost_Tuned_Standard,pct_area_flood_hazard_5yr_low,0.0,Percent Area Flood Hazard 5Yr Low
+XGBoost_Tuned_Standard,pct_area_flood_hazard_100yr_low,0.0,Percent Area Flood Hazard 100Yr Low
+XGBoost_Tuned_Standard,pct_area_landslide_hazard_med,0.0,Percent Area Landslide Hazard Med
+XGBoost_Tuned_Standard,pct_area_landslide_hazard_low,0.0,Percent Area Landslide Hazard Low
+XGBoost_Tuned_Standard,pct_area_tree_cover,0.0,Percent Area Tree Cover

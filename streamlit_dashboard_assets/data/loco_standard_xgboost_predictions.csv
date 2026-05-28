@@ -1,0 +1,961 @@
+adm3_pcode,adm3_en,year_month,target_month,next_month_risk_level,model,mode,actual_encoded,predicted_encoded,actual_label,predicted_label,prob_low,prob_medium,prob_high
+PH104305000,Cagayan de Oro City,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.49618483,0.24307945,0.26073575
+PH104305000,Cagayan de Oro City,2016-05-01,2016-06-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.28350472,0.071701266,0.64479405
+PH104305000,Cagayan de Oro City,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.2478384,0.20416212,0.54799944
+PH104305000,Cagayan de Oro City,2016-07-01,2016-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.24548715,0.2765996,0.47791326
+PH104305000,Cagayan de Oro City,2016-08-01,2016-09-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.2642527,0.49740136,0.23834595
+PH104305000,Cagayan de Oro City,2016-09-01,2016-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.13302675,0.40780813,0.4591652
+PH104305000,Cagayan de Oro City,2016-10-01,2016-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.16404833,0.40589365,0.43005803
+PH104305000,Cagayan de Oro City,2016-11-01,2016-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.20835383,0.43694398,0.35470223
+PH104305000,Cagayan de Oro City,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.43675998,0.3914762,0.1717638
+PH104305000,Cagayan de Oro City,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5594501,0.34395313,0.09659676
+PH104305000,Cagayan de Oro City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6297447,0.26662788,0.10362745
+PH104305000,Cagayan de Oro City,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.780801,0.17496492,0.044234138
+PH104305000,Cagayan de Oro City,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.83520836,0.10855072,0.056240946
+PH104305000,Cagayan de Oro City,2017-05-01,2017-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7438915,0.1959545,0.060154043
+PH104305000,Cagayan de Oro City,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.42095467,0.35671878,0.22232649
+PH104305000,Cagayan de Oro City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.44262174,0.42904764,0.1283306
+PH104305000,Cagayan de Oro City,2017-08-01,2017-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.27223328,0.4866215,0.24114527
+PH104305000,Cagayan de Oro City,2017-09-01,2017-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.48756588,0.40104535,0.1113887
+PH104305000,Cagayan de Oro City,2017-10-01,2017-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.53866833,0.38473138,0.07660025
+PH104305000,Cagayan de Oro City,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6796221,0.28850195,0.031875923
+PH104305000,Cagayan de Oro City,2017-12-01,2018-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6355241,0.2852539,0.07922198
+PH104305000,Cagayan de Oro City,2018-01-01,2018-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8329495,0.121896565,0.045153864
+PH104305000,Cagayan de Oro City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8124921,0.13466646,0.052841466
+PH104305000,Cagayan de Oro City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8372778,0.15409032,0.0086317975
+PH104305000,Cagayan de Oro City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8281565,0.14434867,0.02749489
+PH104305000,Cagayan de Oro City,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.63254344,0.22141893,0.1460376
+PH104305000,Cagayan de Oro City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.26407894,0.39082444,0.34509662
+PH104305000,Cagayan de Oro City,2018-07-01,2018-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.3284469,0.52705324,0.14449985
+PH104305000,Cagayan de Oro City,2018-08-01,2018-09-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.18213116,0.48485374,0.3330151
+PH104305000,Cagayan de Oro City,2018-09-01,2018-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.13394676,0.27753395,0.5885193
+PH104305000,Cagayan de Oro City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.1425279,0.34849346,0.50897866
+PH104305000,Cagayan de Oro City,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.17259032,0.398576,0.42883372
+PH104305000,Cagayan de Oro City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.21084997,0.50003606,0.289114
+PH104305000,Cagayan de Oro City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.28970912,0.3063762,0.40391475
+PH104305000,Cagayan de Oro City,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.35240886,0.54505354,0.10253762
+PH104305000,Cagayan de Oro City,2019-03-01,2019-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.45911,0.23839283,0.30249724
+PH104305000,Cagayan de Oro City,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5445423,0.26275474,0.192703
+PH104305000,Cagayan de Oro City,2019-05-01,2019-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.519371,0.16391517,0.31671384
+PH104305000,Cagayan de Oro City,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.21913181,0.2137142,0.567154
+PH104305000,Cagayan de Oro City,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.23730671,0.2243456,0.53834766
+PH104305000,Cagayan de Oro City,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.067541294,0.30023482,0.63222384
+PH104305000,Cagayan de Oro City,2019-09-01,2019-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.05542834,0.6935991,0.25097254
+PH104305000,Cagayan de Oro City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.12445488,0.54213864,0.33340642
+PH104305000,Cagayan de Oro City,2019-11-01,2019-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.17954634,0.35758525,0.46286836
+PH104305000,Cagayan de Oro City,2019-12-01,2020-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1146776,0.5069936,0.37832883
+PH104305000,Cagayan de Oro City,2020-01-01,2020-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.27299672,0.6221236,0.10487972
+PH104305000,Cagayan de Oro City,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.3687982,0.47904485,0.15215692
+PH104305000,Cagayan de Oro City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6859765,0.26454896,0.049474515
+PH104305000,Cagayan de Oro City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.63186157,0.21782798,0.15031046
+PH104305000,Cagayan de Oro City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6268732,0.06668987,0.30643693
+PH104305000,Cagayan de Oro City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.29397455,0.13264881,0.57337666
+PH104305000,Cagayan de Oro City,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.3583398,0.20008965,0.44157058
+PH104305000,Cagayan de Oro City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.45356354,0.35015523,0.19628121
+PH104305000,Cagayan de Oro City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5531891,0.28175187,0.16505906
+PH104305000,Cagayan de Oro City,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.70411736,0.26454613,0.031336453
+PH104305000,Cagayan de Oro City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8571087,0.12570283,0.01718841
+PH104305000,Cagayan de Oro City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8596291,0.12915318,0.0112176975
+PH104305000,Cagayan de Oro City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8955264,0.09463146,0.009842123
+PH104305000,Cagayan de Oro City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7844136,0.1752432,0.040343255
+PH104305000,Cagayan de Oro City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8752966,0.108033665,0.01666979
+PH104305000,Cagayan de Oro City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8132671,0.13410394,0.052628968
+PH104305000,Cagayan de Oro City,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.77835476,0.16619168,0.055453513
+PH104305000,Cagayan de Oro City,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.44175398,0.38451338,0.17373264
+PH104305000,Cagayan de Oro City,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5595747,0.34268343,0.097741835
+PH104305000,Cagayan de Oro City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.52646405,0.41339847,0.060137484
+PH104305000,Cagayan de Oro City,2021-09-01,2021-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5796693,0.33885854,0.081472196
+PH104305000,Cagayan de Oro City,2021-10-01,2021-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.53031665,0.39827982,0.07140349
+PH104305000,Cagayan de Oro City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.54859066,0.38621888,0.0651905
+PH104305000,Cagayan de Oro City,2021-12-01,2022-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.51437676,0.40410513,0.081518136
+PH104305000,Cagayan de Oro City,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.72377086,0.20815858,0.06807056
+PH104305000,Cagayan de Oro City,2022-02-01,2022-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.72286355,0.22948943,0.04764704
+PH104305000,Cagayan de Oro City,2022-03-01,2022-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.81937444,0.15951012,0.021115486
+PH104305000,Cagayan de Oro City,2022-04-01,2022-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5754483,0.2949991,0.12955265
+PH104305000,Cagayan de Oro City,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5012421,0.38394648,0.11481143
+PH104305000,Cagayan de Oro City,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.35493216,0.36093533,0.28413254
+PH104305000,Cagayan de Oro City,2022-07-01,2022-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.31854278,0.34180847,0.33964878
+PH104305000,Cagayan de Oro City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.41210577,0.45160913,0.1362851
+PH104305000,Cagayan de Oro City,2022-09-01,2022-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.501614,0.45837384,0.040012162
+PH104305000,Cagayan de Oro City,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5806338,0.38848248,0.030883713
+PH104305000,Cagayan de Oro City,2022-11-01,2022-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.64911723,0.32628182,0.02460099
+PH137401000,City of Mandaluyong,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8363536,0.120628506,0.043017913
+PH137401000,City of Mandaluyong,2016-05-01,2016-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.74972683,0.16479996,0.08547317
+PH137401000,City of Mandaluyong,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.18322824,0.506077,0.31069475
+PH137401000,City of Mandaluyong,2016-07-01,2016-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.15987672,0.5466052,0.29351807
+PH137401000,City of Mandaluyong,2016-08-01,2016-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.1302122,0.21575077,0.654037
+PH137401000,City of Mandaluyong,2016-09-01,2016-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.050557744,0.1714665,0.77797574
+PH137401000,City of Mandaluyong,2016-10-01,2016-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.089449696,0.35377398,0.55677634
+PH137401000,City of Mandaluyong,2016-11-01,2016-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2740348,0.5841524,0.14181277
+PH137401000,City of Mandaluyong,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2460906,0.5738504,0.18005902
+PH137401000,City of Mandaluyong,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.59151566,0.33987296,0.06861138
+PH137401000,City of Mandaluyong,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7454456,0.23012403,0.024430346
+PH137401000,City of Mandaluyong,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8199698,0.15869936,0.021330904
+PH137401000,City of Mandaluyong,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.85873693,0.10557624,0.03568683
+PH137401000,City of Mandaluyong,2017-05-01,2017-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.75362927,0.18239512,0.0639756
+PH137401000,City of Mandaluyong,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2407313,0.52922726,0.23004144
+PH137401000,City of Mandaluyong,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.14577436,0.39272726,0.46149844
+PH137401000,City of Mandaluyong,2017-08-01,2017-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.07244222,0.29162768,0.6359301
+PH137401000,City of Mandaluyong,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.071955696,0.37531236,0.552732
+PH137401000,City of Mandaluyong,2017-10-01,2017-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.26518196,0.4408973,0.29392073
+PH137401000,City of Mandaluyong,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.35950533,0.51133126,0.12916346
+PH137401000,City of Mandaluyong,2017-12-01,2018-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.46061668,0.41812652,0.12125684
+PH137401000,City of Mandaluyong,2018-01-01,2018-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6272995,0.33641428,0.036286235
+PH137401000,City of Mandaluyong,2018-02-01,2018-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.58324915,0.36653855,0.050212275
+PH137401000,City of Mandaluyong,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8405387,0.13661742,0.022843938
+PH137401000,City of Mandaluyong,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8123735,0.15794542,0.029681046
+PH137401000,City of Mandaluyong,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6633128,0.30716795,0.029519264
+PH137401000,City of Mandaluyong,2018-06-01,2018-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.48520368,0.34204403,0.17275225
+PH137401000,City of Mandaluyong,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.13588415,0.6110728,0.25304312
+PH137401000,City of Mandaluyong,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24395572,0.44232962,0.31371468
+PH137401000,City of Mandaluyong,2018-09-01,2018-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.22055036,0.23782885,0.5416208
+PH137401000,City of Mandaluyong,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1319621,0.5615332,0.30650473
+PH137401000,City of Mandaluyong,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.09665192,0.7628218,0.14052632
+PH137401000,City of Mandaluyong,2018-12-01,2019-01-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.38257274,0.4774401,0.13998719
+PH137401000,City of Mandaluyong,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.589508,0.32931843,0.081173584
+PH137401000,City of Mandaluyong,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.38249382,0.5012812,0.11622501
+PH137401000,City of Mandaluyong,2019-03-01,2019-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.761812,0.17469473,0.063493304
+PH137401000,City of Mandaluyong,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8099702,0.13509783,0.05493198
+PH137401000,City of Mandaluyong,2019-05-01,2019-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6405091,0.17709137,0.18239945
+PH137401000,City of Mandaluyong,2019-06-01,2019-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.21891248,0.40622488,0.3748626
+PH137401000,City of Mandaluyong,2019-07-01,2019-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.17142007,0.4015614,0.42701852
+PH137401000,City of Mandaluyong,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.064894624,0.1829303,0.7521751
+PH137401000,City of Mandaluyong,2019-09-01,2019-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.05374024,0.15061589,0.79564387
+PH137401000,City of Mandaluyong,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.110065535,0.39522976,0.49470472
+PH137401000,City of Mandaluyong,2019-11-01,2019-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14643757,0.50102985,0.35253263
+PH137401000,City of Mandaluyong,2019-12-01,2020-01-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.27170575,0.3841724,0.34412184
+PH137401000,City of Mandaluyong,2020-01-01,2020-02-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.34288365,0.5639859,0.09313043
+PH137401000,City of Mandaluyong,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.40970004,0.5063118,0.08398822
+PH137401000,City of Mandaluyong,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.83437157,0.1388595,0.026768915
+PH137401000,City of Mandaluyong,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.85776204,0.11083195,0.031406023
+PH137401000,City of Mandaluyong,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8434857,0.11501723,0.04149702
+PH137401000,City of Mandaluyong,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5733474,0.27736428,0.14928836
+PH137401000,City of Mandaluyong,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.3659369,0.5308161,0.103247024
+PH137401000,City of Mandaluyong,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.59467936,0.26825413,0.13706647
+PH137401000,City of Mandaluyong,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.511698,0.3142484,0.17405355
+PH137401000,City of Mandaluyong,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5886624,0.2539334,0.1574042
+PH137401000,City of Mandaluyong,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.42443275,0.43198782,0.14357948
+PH137401000,City of Mandaluyong,2020-12-01,2021-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.27035788,0.6022632,0.12737888
+PH137401000,City of Mandaluyong,2021-01-01,2021-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.52713203,0.448642,0.024225991
+PH137401000,City of Mandaluyong,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6001867,0.3510568,0.048756517
+PH137401000,City of Mandaluyong,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7194609,0.25987288,0.020666163
+PH137401000,City of Mandaluyong,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.74288785,0.22050452,0.03660762
+PH137401000,City of Mandaluyong,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7110552,0.27836552,0.010579274
+PH137401000,City of Mandaluyong,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.4615266,0.5133752,0.025098177
+PH137401000,City of Mandaluyong,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.4900372,0.37437305,0.1355898
+PH137401000,City of Mandaluyong,2021-08-01,2021-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.28933823,0.5002252,0.21043663
+PH137401000,City of Mandaluyong,2021-09-01,2021-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.17111176,0.50389963,0.32498863
+PH137401000,City of Mandaluyong,2021-10-01,2021-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2647905,0.64905745,0.08615207
+PH137401000,City of Mandaluyong,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.42296234,0.5275662,0.049471494
+PH137401000,City of Mandaluyong,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.2384704,0.66660315,0.09492646
+PH137401000,City of Mandaluyong,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5399849,0.4266079,0.03340723
+PH137401000,City of Mandaluyong,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7522284,0.2061225,0.04164911
+PH137401000,City of Mandaluyong,2022-03-01,2022-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.72869164,0.2501412,0.021167168
+PH137401000,City of Mandaluyong,2022-04-01,2022-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7947709,0.17021158,0.035017557
+PH137401000,City of Mandaluyong,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.45980072,0.41726965,0.12292966
+PH137401000,City of Mandaluyong,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.12937489,0.504873,0.36575213
+PH137401000,City of Mandaluyong,2022-07-01,2022-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.109400235,0.348984,0.5416158
+PH137401000,City of Mandaluyong,2022-08-01,2022-09-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.095984265,0.4976331,0.40638268
+PH137401000,City of Mandaluyong,2022-09-01,2022-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.036455072,0.25314024,0.7104047
+PH137401000,City of Mandaluyong,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.051444303,0.6517014,0.2968543
+PH137401000,City of Mandaluyong,2022-11-01,2022-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.11469017,0.77287364,0.11243618
+PH137603000,City of Muntinlupa,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8751838,0.09838973,0.026426421
+PH137603000,City of Muntinlupa,2016-05-01,2016-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8070286,0.14576429,0.047207125
+PH137603000,City of Muntinlupa,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.662525,0.21894418,0.11853082
+PH137603000,City of Muntinlupa,2016-07-01,2016-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.3475001,0.32471967,0.32778028
+PH137603000,City of Muntinlupa,2016-08-01,2016-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.16691278,0.23559052,0.5974967
+PH137603000,City of Muntinlupa,2016-09-01,2016-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.19219388,0.3155688,0.49223733
+PH137603000,City of Muntinlupa,2016-10-01,2016-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.23923157,0.4574464,0.30332202
+PH137603000,City of Muntinlupa,2016-11-01,2016-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.35328856,0.46036986,0.18634158
+PH137603000,City of Muntinlupa,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.38816473,0.49036407,0.12147125
+PH137603000,City of Muntinlupa,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.78465784,0.19236286,0.02297936
+PH137603000,City of Muntinlupa,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.82125646,0.16384283,0.014900787
+PH137603000,City of Muntinlupa,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.837107,0.1498951,0.012997913
+PH137603000,City of Muntinlupa,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.9211154,0.052645437,0.026239188
+PH137603000,City of Muntinlupa,2017-05-01,2017-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.83495337,0.12017259,0.04487405
+PH137603000,City of Muntinlupa,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.41344112,0.4415921,0.14496677
+PH137603000,City of Muntinlupa,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.2472841,0.26560983,0.48710603
+PH137603000,City of Muntinlupa,2017-08-01,2017-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.17077559,0.33581665,0.49340776
+PH137603000,City of Muntinlupa,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.19947653,0.38536862,0.41515484
+PH137603000,City of Muntinlupa,2017-10-01,2017-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.19257157,0.49290243,0.314526
+PH137603000,City of Muntinlupa,2017-11-01,2017-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14048016,0.580816,0.2787039
+PH137603000,City of Muntinlupa,2017-12-01,2018-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14659004,0.57926846,0.2741415
+PH137603000,City of Muntinlupa,2018-01-01,2018-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.692047,0.27792203,0.030030983
+PH137603000,City of Muntinlupa,2018-02-01,2018-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7825767,0.20336635,0.014056924
+PH137603000,City of Muntinlupa,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8504036,0.1346847,0.014911672
+PH137603000,City of Muntinlupa,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8588583,0.12605241,0.015089316
+PH137603000,City of Muntinlupa,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7669597,0.2125274,0.020512896
+PH137603000,City of Muntinlupa,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.39183712,0.49390087,0.11426202
+PH137603000,City of Muntinlupa,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24539419,0.5408609,0.21374492
+PH137603000,City of Muntinlupa,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.209476,0.6386423,0.1518817
+PH137603000,City of Muntinlupa,2018-09-01,2018-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.2970765,0.27262115,0.43030238
+PH137603000,City of Muntinlupa,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.20409809,0.66375476,0.13214715
+PH137603000,City of Muntinlupa,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.077730626,0.7986166,0.12365282
+PH137603000,City of Muntinlupa,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.07994079,0.41233525,0.5077239
+PH137603000,City of Muntinlupa,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.46199793,0.40112534,0.13687673
+PH137603000,City of Muntinlupa,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6181508,0.3420754,0.03977387
+PH137603000,City of Muntinlupa,2019-03-01,2019-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.851981,0.1328642,0.015154808
+PH137603000,City of Muntinlupa,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.88732433,0.082805365,0.029870328
+PH137603000,City of Muntinlupa,2019-05-01,2019-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.81171364,0.1226171,0.06566926
+PH137603000,City of Muntinlupa,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.35858676,0.47534326,0.16607
+PH137603000,City of Muntinlupa,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.24949348,0.37809533,0.3724112
+PH137603000,City of Muntinlupa,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.039755777,0.13070089,0.82954335
+PH137603000,City of Muntinlupa,2019-09-01,2019-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.015011027,0.20387499,0.781114
+PH137603000,City of Muntinlupa,2019-10-01,2019-11-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.03282631,0.71684265,0.250331
+PH137603000,City of Muntinlupa,2019-11-01,2019-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.03155086,0.43245935,0.53598976
+PH137603000,City of Muntinlupa,2019-12-01,2020-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.051330652,0.18883038,0.759839
+PH137603000,City of Muntinlupa,2020-01-01,2020-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.4158301,0.38542446,0.19874541
+PH137603000,City of Muntinlupa,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5520442,0.39587042,0.052085374
+PH137603000,City of Muntinlupa,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8572819,0.11662494,0.026093185
+PH137603000,City of Muntinlupa,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.9259238,0.056030042,0.018046096
+PH137603000,City of Muntinlupa,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8837753,0.07230808,0.04391656
+PH137603000,City of Muntinlupa,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7571285,0.18285255,0.060018983
+PH137603000,City of Muntinlupa,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6696563,0.2522788,0.078064956
+PH137603000,City of Muntinlupa,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.78913146,0.09916329,0.11170528
+PH137603000,City of Muntinlupa,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.78760594,0.10865024,0.103743784
+PH137603000,City of Muntinlupa,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.76711977,0.11051217,0.12236809
+PH137603000,City of Muntinlupa,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6474806,0.18543547,0.16708392
+PH137603000,City of Muntinlupa,2020-12-01,2021-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24188094,0.6027424,0.15537672
+PH137603000,City of Muntinlupa,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6997944,0.28352293,0.01668262
+PH137603000,City of Muntinlupa,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8602685,0.12237579,0.017355755
+PH137603000,City of Muntinlupa,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.82894695,0.16160625,0.0094468575
+PH137603000,City of Muntinlupa,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.92387086,0.06608116,0.010047985
+PH137603000,City of Muntinlupa,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.88181305,0.11058517,0.0076018013
+PH137603000,City of Muntinlupa,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7535361,0.22600113,0.020462733
+PH137603000,City of Muntinlupa,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.67603624,0.1784368,0.14552693
+PH137603000,City of Muntinlupa,2021-08-01,2021-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.38731277,0.41449955,0.19818771
+PH137603000,City of Muntinlupa,2021-09-01,2021-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.35185757,0.43380183,0.21434064
+PH137603000,City of Muntinlupa,2021-10-01,2021-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.33549926,0.5443496,0.1201511
+PH137603000,City of Muntinlupa,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.3060584,0.5971149,0.09682663
+PH137603000,City of Muntinlupa,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.4589411,0.3468425,0.1942164
+PH137603000,City of Muntinlupa,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7946494,0.18729636,0.018054152
+PH137603000,City of Muntinlupa,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8758236,0.112968214,0.011208167
+PH137603000,City of Muntinlupa,2022-03-01,2022-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8881327,0.101129,0.010738267
+PH137603000,City of Muntinlupa,2022-04-01,2022-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.88567156,0.08997353,0.0243549
+PH137603000,City of Muntinlupa,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7427614,0.17854798,0.078690656
+PH137603000,City of Muntinlupa,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.362728,0.40878156,0.22849043
+PH137603000,City of Muntinlupa,2022-07-01,2022-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.12783873,0.16254455,0.7096167
+PH137603000,City of Muntinlupa,2022-08-01,2022-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.056616265,0.23663172,0.706752
+PH137603000,City of Muntinlupa,2022-09-01,2022-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.022572214,0.25546026,0.7219675
+PH137603000,City of Muntinlupa,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.031557065,0.6175199,0.350923
+PH137603000,City of Muntinlupa,2022-11-01,2022-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.08558708,0.6621255,0.2522874
+PH137503000,City of Navotas,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.87163925,0.09128374,0.03707704
+PH137503000,City of Navotas,2016-05-01,2016-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7428739,0.1561385,0.10098756
+PH137503000,City of Navotas,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.20190874,0.4415515,0.35653976
+PH137503000,City of Navotas,2016-07-01,2016-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.36801004,0.11151724,0.52047276
+PH137503000,City of Navotas,2016-08-01,2016-09-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.08340036,0.14755005,0.7690496
+PH137503000,City of Navotas,2016-09-01,2016-10-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.10462041,0.3652492,0.5301304
+PH137503000,City of Navotas,2016-10-01,2016-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.21132344,0.5186267,0.2700499
+PH137503000,City of Navotas,2016-11-01,2016-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6242986,0.2959239,0.07977758
+PH137503000,City of Navotas,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5465702,0.38504046,0.068389334
+PH137503000,City of Navotas,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.769336,0.19875978,0.03190427
+PH137503000,City of Navotas,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.81018823,0.17303433,0.01677747
+PH137503000,City of Navotas,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.84857565,0.13575849,0.015665874
+PH137503000,City of Navotas,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8744167,0.09753625,0.02804706
+PH137503000,City of Navotas,2017-05-01,2017-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6347232,0.27067527,0.094601534
+PH137503000,City of Navotas,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.23144811,0.5532989,0.21525295
+PH137503000,City of Navotas,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.16147105,0.23294148,0.6055875
+PH137503000,City of Navotas,2017-08-01,2017-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.08042907,0.21267658,0.70689434
+PH137503000,City of Navotas,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.13885552,0.21917753,0.64196694
+PH137503000,City of Navotas,2017-10-01,2017-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.22661638,0.36874503,0.4046386
+PH137503000,City of Navotas,2017-11-01,2017-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.4001725,0.48306242,0.11676513
+PH137503000,City of Navotas,2017-12-01,2018-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.4889283,0.38460785,0.12646389
+PH137503000,City of Navotas,2018-01-01,2018-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.70141816,0.268093,0.030488824
+PH137503000,City of Navotas,2018-02-01,2018-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.80586296,0.17850693,0.015630122
+PH137503000,City of Navotas,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.83406085,0.14942795,0.016511176
+PH137503000,City of Navotas,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.82693404,0.15231153,0.020754421
+PH137503000,City of Navotas,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7342179,0.23969136,0.026090749
+PH137503000,City of Navotas,2018-06-01,2018-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5690453,0.2583069,0.1726478
+PH137503000,City of Navotas,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.2170003,0.3888352,0.39416453
+PH137503000,City of Navotas,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.21484378,0.37684977,0.40830645
+PH137503000,City of Navotas,2018-09-01,2018-10-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.4036381,0.25102553,0.34533638
+PH137503000,City of Navotas,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.43088102,0.47490397,0.09421498
+PH137503000,City of Navotas,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.15364441,0.7975612,0.048794314
+PH137503000,City of Navotas,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.22107786,0.62456006,0.15436205
+PH137503000,City of Navotas,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.675745,0.28605595,0.03819908
+PH137503000,City of Navotas,2019-02-01,2019-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7515366,0.22490329,0.023560086
+PH137503000,City of Navotas,2019-03-01,2019-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.86827976,0.11630829,0.015411938
+PH137503000,City of Navotas,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8881844,0.08594594,0.02586965
+PH137503000,City of Navotas,2019-05-01,2019-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.70727307,0.14940906,0.14331786
+PH137503000,City of Navotas,2019-06-01,2019-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.16033742,0.40727666,0.43238598
+PH137503000,City of Navotas,2019-07-01,2019-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.1504584,0.2467427,0.60279894
+PH137503000,City of Navotas,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.10449358,0.1406792,0.75482726
+PH137503000,City of Navotas,2019-09-01,2019-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.06283199,0.3408004,0.5963676
+PH137503000,City of Navotas,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.15762584,0.63918126,0.20319289
+PH137503000,City of Navotas,2019-11-01,2019-12-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.1580069,0.5640907,0.27790233
+PH137503000,City of Navotas,2019-12-01,2020-01-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.21773028,0.4829923,0.29927748
+PH137503000,City of Navotas,2020-01-01,2020-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5179047,0.3871674,0.09492791
+PH137503000,City of Navotas,2020-02-01,2020-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6339488,0.33785385,0.028197354
+PH137503000,City of Navotas,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8649561,0.10316819,0.031875733
+PH137503000,City of Navotas,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.863519,0.09774296,0.03873801
+PH137503000,City of Navotas,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8527003,0.09110207,0.0561976
+PH137503000,City of Navotas,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.60286653,0.2014751,0.19565836
+PH137503000,City of Navotas,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5502277,0.32581702,0.12395527
+PH137503000,City of Navotas,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5356909,0.30461448,0.15969461
+PH137503000,City of Navotas,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.57623637,0.2750466,0.148717
+PH137503000,City of Navotas,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.77817464,0.08735019,0.13447522
+PH137503000,City of Navotas,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.71052986,0.20567137,0.083798796
+PH137503000,City of Navotas,2020-12-01,2021-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7041996,0.24372116,0.05207925
+PH137503000,City of Navotas,2021-01-01,2021-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.891078,0.102905355,0.006016695
+PH137503000,City of Navotas,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8688843,0.113960996,0.017154701
+PH137503000,City of Navotas,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8329599,0.14912923,0.017910946
+PH137503000,City of Navotas,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8554823,0.12681669,0.017701011
+PH137503000,City of Navotas,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8195044,0.16512287,0.015372764
+PH137503000,City of Navotas,2021-06-01,2021-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2492953,0.64390206,0.106802635
+PH137503000,City of Navotas,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.13204363,0.32898954,0.53896683
+PH137503000,City of Navotas,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.076372854,0.47585046,0.44777668
+PH137503000,City of Navotas,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.17468545,0.30802488,0.5172897
+PH137503000,City of Navotas,2021-10-01,2021-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.41915268,0.48948118,0.09136616
+PH137503000,City of Navotas,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.66355443,0.3119192,0.024526391
+PH137503000,City of Navotas,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.59430856,0.33975697,0.065934524
+PH137503000,City of Navotas,2022-01-01,2022-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.83598953,0.1361446,0.027865903
+PH137503000,City of Navotas,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8305674,0.14405687,0.02537566
+PH137503000,City of Navotas,2022-03-01,2022-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.85561913,0.123301305,0.021079605
+PH137503000,City of Navotas,2022-04-01,2022-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.8120196,0.14319123,0.04478923
+PH137503000,City of Navotas,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.45103112,0.34886542,0.20010342
+PH137503000,City of Navotas,2022-06-01,2022-07-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.13892658,0.44111046,0.4199629
+PH137503000,City of Navotas,2022-07-01,2022-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.038266312,0.15097354,0.8107602
+PH137503000,City of Navotas,2022-08-01,2022-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.044691443,0.18495955,0.770349
+PH137503000,City of Navotas,2022-09-01,2022-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.028024184,0.15183917,0.82013667
+PH137503000,City of Navotas,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.068753384,0.64507776,0.2861688
+PH137503000,City of Navotas,2022-11-01,2022-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.18919893,0.6130311,0.19776995
+PH015518000,Dagupan City,2016-04-01,2016-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7482804,0.14088506,0.110834524
+PH015518000,Dagupan City,2016-05-01,2016-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.23476386,0.35583338,0.4094028
+PH015518000,Dagupan City,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.054891676,0.28463176,0.6604765
+PH015518000,Dagupan City,2016-07-01,2016-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.031254143,0.08108239,0.8876635
+PH015518000,Dagupan City,2016-08-01,2016-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.07515204,0.3761315,0.5487165
+PH015518000,Dagupan City,2016-09-01,2016-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.07700339,0.4409544,0.4820422
+PH015518000,Dagupan City,2016-10-01,2016-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.0689672,0.6677527,0.26328012
+PH015518000,Dagupan City,2016-11-01,2016-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.20652424,0.75113636,0.042339392
+PH015518000,Dagupan City,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.28087547,0.6701204,0.049004115
+PH015518000,Dagupan City,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.55871576,0.39610964,0.045174543
+PH015518000,Dagupan City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5668291,0.40457454,0.02859639
+PH015518000,Dagupan City,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.709398,0.26105818,0.029543908
+PH015518000,Dagupan City,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.75471425,0.18590906,0.059376683
+PH015518000,Dagupan City,2017-05-01,2017-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.39434937,0.4448255,0.16082513
+PH015518000,Dagupan City,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.081089385,0.44557407,0.47333652
+PH015518000,Dagupan City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.052831367,0.18517183,0.7619968
+PH015518000,Dagupan City,2017-08-01,2017-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.0393406,0.25181985,0.70883954
+PH015518000,Dagupan City,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.08129683,0.38465676,0.5340464
+PH015518000,Dagupan City,2017-10-01,2017-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.13821232,0.66230863,0.199479
+PH015518000,Dagupan City,2017-11-01,2017-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.11259616,0.47543353,0.41197026
+PH015518000,Dagupan City,2017-12-01,2018-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24969094,0.6139366,0.13637246
+PH015518000,Dagupan City,2018-01-01,2018-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.47534803,0.46899155,0.055660427
+PH015518000,Dagupan City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6020632,0.28479207,0.113144726
+PH015518000,Dagupan City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8362499,0.11244901,0.051301092
+PH015518000,Dagupan City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7452977,0.09026984,0.16443245
+PH015518000,Dagupan City,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.30989388,0.2738091,0.41629702
+PH015518000,Dagupan City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.17604277,0.37976322,0.44419405
+PH015518000,Dagupan City,2018-07-01,2018-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.07015203,0.48961195,0.440236
+PH015518000,Dagupan City,2018-08-01,2018-09-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.064154476,0.75377494,0.18207064
+PH015518000,Dagupan City,2018-09-01,2018-10-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.10249991,0.7721339,0.1253662
+PH015518000,Dagupan City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2150733,0.70858866,0.076338
+PH015518000,Dagupan City,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1668656,0.7882043,0.04493003
+PH015518000,Dagupan City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.33763462,0.61438704,0.047978316
+PH015518000,Dagupan City,2019-01-01,2019-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5282729,0.45300305,0.01872403
+PH015518000,Dagupan City,2019-02-01,2019-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6295054,0.35200658,0.018487958
+PH015518000,Dagupan City,2019-03-01,2019-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.82066125,0.16242954,0.01690919
+PH015518000,Dagupan City,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.87145567,0.09512754,0.03341673
+PH015518000,Dagupan City,2019-05-01,2019-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.46339685,0.2630489,0.2735543
+PH015518000,Dagupan City,2019-06-01,2019-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.34173113,0.28960732,0.36866158
+PH015518000,Dagupan City,2019-07-01,2019-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.15182047,0.21448971,0.63368976
+PH015518000,Dagupan City,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.06959216,0.24233411,0.6880737
+PH015518000,Dagupan City,2019-09-01,2019-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.08155597,0.40082464,0.51761943
+PH015518000,Dagupan City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.09870935,0.80432874,0.096961915
+PH015518000,Dagupan City,2019-11-01,2019-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2258868,0.56183964,0.21227357
+PH015518000,Dagupan City,2019-12-01,2020-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.28447667,0.63743776,0.07808557
+PH015518000,Dagupan City,2020-01-01,2020-02-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.4447502,0.50868297,0.046566866
+PH015518000,Dagupan City,2020-02-01,2020-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.736876,0.23382033,0.029303633
+PH015518000,Dagupan City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.88703597,0.09194228,0.021021735
+PH015518000,Dagupan City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8297426,0.10333636,0.06692105
+PH015518000,Dagupan City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.595554,0.23487395,0.16957206
+PH015518000,Dagupan City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5453655,0.15409943,0.30053505
+PH015518000,Dagupan City,2020-07-01,2020-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5990941,0.17650372,0.22440219
+PH015518000,Dagupan City,2020-08-01,2020-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.22195764,0.18021421,0.5978282
+PH015518000,Dagupan City,2020-09-01,2020-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.116755486,0.2357014,0.6475431
+PH015518000,Dagupan City,2020-10-01,2020-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.14403038,0.37513748,0.48083213
+PH015518000,Dagupan City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.46085235,0.33800098,0.2011467
+PH015518000,Dagupan City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.3398442,0.5876468,0.07250902
+PH015518000,Dagupan City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5913042,0.38297957,0.02571624
+PH015518000,Dagupan City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8288715,0.15063359,0.020494927
+PH015518000,Dagupan City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.9174017,0.05134234,0.03125604
+PH015518000,Dagupan City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.83769345,0.1072982,0.055008277
+PH015518000,Dagupan City,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.67013454,0.256035,0.073830426
+PH015518000,Dagupan City,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6814049,0.1663257,0.15226936
+PH015518000,Dagupan City,2021-07-01,2021-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.34905815,0.22297552,0.42796627
+PH015518000,Dagupan City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.31074244,0.32021472,0.36904287
+PH015518000,Dagupan City,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.14300863,0.3477789,0.5092125
+PH015518000,Dagupan City,2021-10-01,2021-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.2808869,0.53231925,0.18679385
+PH015518000,Dagupan City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5803737,0.38392654,0.035699785
+PH015518000,Dagupan City,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.62488115,0.31899512,0.05612373
+PH015518000,Dagupan City,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.78836066,0.18643405,0.025205307
+PH015518000,Dagupan City,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8255875,0.16125861,0.013153867
+PH015518000,Dagupan City,2022-03-01,2022-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.90905225,0.07267575,0.018271996
+PH015518000,Dagupan City,2022-04-01,2022-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.85393625,0.06820259,0.077861175
+PH015518000,Dagupan City,2022-05-01,2022-06-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.36269525,0.47795868,0.15934603
+PH015518000,Dagupan City,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.4350426,0.17307487,0.3918825
+PH015518000,Dagupan City,2022-07-01,2022-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.21517399,0.26032346,0.5245025
+PH015518000,Dagupan City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.15583412,0.2532978,0.5908681
+PH015518000,Dagupan City,2022-09-01,2022-10-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.1235484,0.2655006,0.61095095
+PH015518000,Dagupan City,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.18874674,0.42569038,0.38556284
+PH015518000,Dagupan City,2022-11-01,2022-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5945927,0.35181844,0.053588856
+PH112402000,Davao City,2016-04-01,2016-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.31969002,0.24360348,0.43670645
+PH112402000,Davao City,2016-05-01,2016-06-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.100942366,0.16108845,0.7379692
+PH112402000,Davao City,2016-06-01,2016-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.014030896,0.13291591,0.8530532
+PH112402000,Davao City,2016-07-01,2016-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.014549444,0.0837218,0.9017288
+PH112402000,Davao City,2016-08-01,2016-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.024625737,0.100791045,0.87458324
+PH112402000,Davao City,2016-09-01,2016-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.043981083,0.18877576,0.7672431
+PH112402000,Davao City,2016-10-01,2016-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.059539974,0.33644634,0.6040136
+PH112402000,Davao City,2016-11-01,2016-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.06424187,0.504648,0.4311102
+PH112402000,Davao City,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1773193,0.52913487,0.2935458
+PH112402000,Davao City,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.15742114,0.61740464,0.22517416
+PH112402000,Davao City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.20008238,0.6724245,0.12749311
+PH112402000,Davao City,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5424143,0.39534706,0.062238608
+PH112402000,Davao City,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.59804016,0.31376323,0.088196546
+PH112402000,Davao City,2017-05-01,2017-06-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.36130825,0.37551272,0.26317906
+PH112402000,Davao City,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.17482574,0.50713325,0.31804097
+PH112402000,Davao City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.30641776,0.47506428,0.21851793
+PH112402000,Davao City,2017-08-01,2017-09-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.093518,0.5750457,0.3314363
+PH112402000,Davao City,2017-09-01,2017-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.19092996,0.57850116,0.23056884
+PH112402000,Davao City,2017-10-01,2017-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.411379,0.47281185,0.11580916
+PH112402000,Davao City,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5045957,0.42701012,0.06839419
+PH112402000,Davao City,2017-12-01,2018-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.49034756,0.4586109,0.05104156
+PH112402000,Davao City,2018-01-01,2018-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6678085,0.29118726,0.04100425
+PH112402000,Davao City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5309485,0.40973696,0.059314486
+PH112402000,Davao City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.67649287,0.28687137,0.036635753
+PH112402000,Davao City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.3993485,0.3366435,0.26400802
+PH112402000,Davao City,2018-05-01,2018-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.2409604,0.3349392,0.42410037
+PH112402000,Davao City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.12394575,0.25829664,0.6177576
+PH112402000,Davao City,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.046645734,0.2369033,0.7164509
+PH112402000,Davao City,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.048414204,0.18012287,0.7714629
+PH112402000,Davao City,2018-09-01,2018-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.10907777,0.39110896,0.4998132
+PH112402000,Davao City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.18819164,0.5235701,0.28823826
+PH112402000,Davao City,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1444062,0.5549004,0.3006934
+PH112402000,Davao City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.16329286,0.5875771,0.24913007
+PH112402000,Davao City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.15674327,0.5186702,0.32458657
+PH112402000,Davao City,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1714976,0.6500578,0.17844461
+PH112402000,Davao City,2019-03-01,2019-04-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.2074878,0.34735075,0.4451615
+PH112402000,Davao City,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.18848446,0.14747263,0.66404295
+PH112402000,Davao City,2019-05-01,2019-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.12086189,0.11576411,0.763374
+PH112402000,Davao City,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.04399108,0.07214288,0.883866
+PH112402000,Davao City,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.017127221,0.06903151,0.9138413
+PH112402000,Davao City,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.049604397,0.22293843,0.72745717
+PH112402000,Davao City,2019-09-01,2019-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.035916574,0.146785,0.8172984
+PH112402000,Davao City,2019-10-01,2019-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.06617269,0.54654443,0.3872829
+PH112402000,Davao City,2019-11-01,2019-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.18203755,0.48547512,0.33248731
+PH112402000,Davao City,2019-12-01,2020-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.37857422,0.31763458,0.30379117
+PH112402000,Davao City,2020-01-01,2020-02-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.34015346,0.39858693,0.26125965
+PH112402000,Davao City,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.34413898,0.58063585,0.075225145
+PH112402000,Davao City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.62922776,0.20025519,0.17051707
+PH112402000,Davao City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.34164235,0.14803506,0.5103226
+PH112402000,Davao City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.30201066,0.08551566,0.6124737
+PH112402000,Davao City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.16759603,0.094496205,0.73790777
+PH112402000,Davao City,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.10748685,0.19977313,0.69274
+PH112402000,Davao City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.1425376,0.19532265,0.6621397
+PH112402000,Davao City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.1642736,0.16657552,0.6691509
+PH112402000,Davao City,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.35699037,0.34292755,0.3000821
+PH112402000,Davao City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5969777,0.3123459,0.09067638
+PH112402000,Davao City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.38108838,0.43301347,0.18589818
+PH112402000,Davao City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6854376,0.25364718,0.06091518
+PH112402000,Davao City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5541961,0.36293566,0.08286823
+PH112402000,Davao City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.44856468,0.44862983,0.10280544
+PH112402000,Davao City,2021-04-01,2021-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5023525,0.39907837,0.09856918
+PH112402000,Davao City,2021-05-01,2021-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2757383,0.5680359,0.1562258
+PH112402000,Davao City,2021-06-01,2021-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.07691069,0.59507084,0.32801852
+PH112402000,Davao City,2021-07-01,2021-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1604796,0.54817456,0.29134583
+PH112402000,Davao City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.11519432,0.6237084,0.26109728
+PH112402000,Davao City,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.14689294,0.52161855,0.33148852
+PH112402000,Davao City,2021-10-01,2021-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.35160556,0.39477685,0.25361758
+PH112402000,Davao City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.42960426,0.4977948,0.07260091
+PH112402000,Davao City,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.24438524,0.61983716,0.13577755
+PH112402000,Davao City,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.48797184,0.3354723,0.17655589
+PH112402000,Davao City,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.423164,0.30391297,0.27292302
+PH112402000,Davao City,2022-03-01,2022-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6214436,0.18026994,0.1982864
+PH112402000,Davao City,2022-04-01,2022-05-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.35876834,0.23527816,0.40595347
+PH112402000,Davao City,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.059305094,0.26392728,0.67676765
+PH112402000,Davao City,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.14122139,0.4062345,0.45254415
+PH112402000,Davao City,2022-07-01,2022-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.10653056,0.29292735,0.60054207
+PH112402000,Davao City,2022-08-01,2022-09-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.14940843,0.66579366,0.1847979
+PH112402000,Davao City,2022-09-01,2022-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.13047907,0.44895148,0.4205695
+PH112402000,Davao City,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.053170092,0.71915054,0.22767934
+PH112402000,Davao City,2022-11-01,2022-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.075031556,0.61720526,0.30776316
+PH063022000,Iloilo City,2016-04-01,2016-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.48732916,0.3189544,0.19371648
+PH063022000,Iloilo City,2016-05-01,2016-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.23158668,0.22736187,0.54105145
+PH063022000,Iloilo City,2016-06-01,2016-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.013492919,0.14510316,0.84140396
+PH063022000,Iloilo City,2016-07-01,2016-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.0081565,0.11817419,0.87366927
+PH063022000,Iloilo City,2016-08-01,2016-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.01479746,0.16799583,0.8172067
+PH063022000,Iloilo City,2016-09-01,2016-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.019852867,0.16682366,0.8133235
+PH063022000,Iloilo City,2016-10-01,2016-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.07123789,0.5096097,0.4191524
+PH063022000,Iloilo City,2016-11-01,2016-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.058887985,0.64801455,0.2930975
+PH063022000,Iloilo City,2016-12-01,2017-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.15301755,0.5717193,0.27526322
+PH063022000,Iloilo City,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6501754,0.24470073,0.10512388
+PH063022000,Iloilo City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.61708635,0.33158052,0.051333115
+PH063022000,Iloilo City,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8523267,0.13039373,0.017279593
+PH063022000,Iloilo City,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.82238215,0.1179938,0.059624057
+PH063022000,Iloilo City,2017-05-01,2017-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6416238,0.2207592,0.13761702
+PH063022000,Iloilo City,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.15157141,0.4319931,0.41643548
+PH063022000,Iloilo City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.031009492,0.14753325,0.82145727
+PH063022000,Iloilo City,2017-08-01,2017-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.029682955,0.18013477,0.79018223
+PH063022000,Iloilo City,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.027515346,0.25896168,0.713523
+PH063022000,Iloilo City,2017-10-01,2017-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.12702343,0.6721282,0.20084839
+PH063022000,Iloilo City,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.17445588,0.6044406,0.22110353
+PH063022000,Iloilo City,2017-12-01,2018-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.20991172,0.6401514,0.14993684
+PH063022000,Iloilo City,2018-01-01,2018-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6218088,0.31948525,0.058705933
+PH063022000,Iloilo City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.56275684,0.41200745,0.025235716
+PH063022000,Iloilo City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.77247286,0.20654944,0.020977663
+PH063022000,Iloilo City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.85869205,0.106450535,0.03485745
+PH063022000,Iloilo City,2018-05-01,2018-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.47239527,0.3508115,0.17679316
+PH063022000,Iloilo City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.07784402,0.31726328,0.60489273
+PH063022000,Iloilo City,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.02266015,0.17255343,0.80478644
+PH063022000,Iloilo City,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.015408918,0.16296859,0.8216225
+PH063022000,Iloilo City,2018-09-01,2018-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.021512628,0.11747186,0.8610155
+PH063022000,Iloilo City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.09021369,0.7084261,0.2013602
+PH063022000,Iloilo City,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.052586477,0.53121364,0.41619986
+PH063022000,Iloilo City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.07512581,0.57348454,0.35138968
+PH063022000,Iloilo City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24714157,0.5454889,0.20736952
+PH063022000,Iloilo City,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.23776402,0.46045744,0.30177858
+PH063022000,Iloilo City,2019-03-01,2019-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.31197143,0.40353662,0.28449196
+PH063022000,Iloilo City,2019-04-01,2019-05-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.30970427,0.28509346,0.40520224
+PH063022000,Iloilo City,2019-05-01,2019-06-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.085688755,0.2592179,0.6550934
+PH063022000,Iloilo City,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.0106497165,0.15081874,0.8385315
+PH063022000,Iloilo City,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.007406544,0.07903239,0.91356105
+PH063022000,Iloilo City,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.013190489,0.09221191,0.89459765
+PH063022000,Iloilo City,2019-09-01,2019-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.021091375,0.20713924,0.77176934
+PH063022000,Iloilo City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.05816186,0.74770427,0.19413388
+PH063022000,Iloilo City,2019-11-01,2019-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.079398155,0.6387865,0.28181535
+PH063022000,Iloilo City,2019-12-01,2020-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.059808336,0.49400315,0.44618854
+PH063022000,Iloilo City,2020-01-01,2020-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2771152,0.5631321,0.15975268
+PH063022000,Iloilo City,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.40365565,0.4742308,0.12211356
+PH063022000,Iloilo City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.47591758,0.42584085,0.09824155
+PH063022000,Iloilo City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.54376876,0.34227276,0.11395849
+PH063022000,Iloilo City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6418805,0.14879426,0.20932524
+PH063022000,Iloilo City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.06250961,0.21898273,0.7185076
+PH063022000,Iloilo City,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.039415322,0.22006017,0.74052453
+PH063022000,Iloilo City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.040284466,0.17829688,0.7814186
+PH063022000,Iloilo City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.08510541,0.3137536,0.601141
+PH063022000,Iloilo City,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.32804638,0.4697071,0.20224652
+PH063022000,Iloilo City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.36917803,0.3467946,0.2840274
+PH063022000,Iloilo City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.36666563,0.42017296,0.21316142
+PH063022000,Iloilo City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7343087,0.24327059,0.022420688
+PH063022000,Iloilo City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6705507,0.29950908,0.02994023
+PH063022000,Iloilo City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7936187,0.19086792,0.01551346
+PH063022000,Iloilo City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.76704955,0.19685277,0.03609767
+PH063022000,Iloilo City,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6689799,0.26584494,0.065175235
+PH063022000,Iloilo City,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.19100827,0.52457756,0.2844142
+PH063022000,Iloilo City,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.1742907,0.4012522,0.42445707
+PH063022000,Iloilo City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.07048877,0.38946852,0.54004276
+PH063022000,Iloilo City,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.20897704,0.43326324,0.35775974
+PH063022000,Iloilo City,2021-10-01,2021-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.19466005,0.5854736,0.2198663
+PH063022000,Iloilo City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.40908828,0.4075013,0.18341045
+PH063022000,Iloilo City,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.4319997,0.47745383,0.090546474
+PH063022000,Iloilo City,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.71947545,0.26324463,0.017279986
+PH063022000,Iloilo City,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7285922,0.24348542,0.02792235
+PH063022000,Iloilo City,2022-03-01,2022-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.88626516,0.09992627,0.013808548
+PH063022000,Iloilo City,2022-04-01,2022-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.69704694,0.2548636,0.048089433
+PH063022000,Iloilo City,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.31663564,0.57085174,0.112512596
+PH063022000,Iloilo City,2022-06-01,2022-07-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.042302478,0.48670647,0.47099102
+PH063022000,Iloilo City,2022-07-01,2022-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.05676044,0.28638902,0.65685046
+PH063022000,Iloilo City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.046153657,0.5012177,0.45262858
+PH063022000,Iloilo City,2022-09-01,2022-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.04970088,0.66572297,0.28457615
+PH063022000,Iloilo City,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.096771225,0.8193265,0.08390231
+PH063022000,Iloilo City,2022-11-01,2022-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.1830472,0.6886867,0.12826608
+PH050506000,Legazpi City,2016-04-01,2016-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7829956,0.17485105,0.042153362
+PH050506000,Legazpi City,2016-05-01,2016-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5647232,0.2933613,0.14191553
+PH050506000,Legazpi City,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.46383664,0.32695743,0.20920591
+PH050506000,Legazpi City,2016-07-01,2016-08-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.38161466,0.31267664,0.30570874
+PH050506000,Legazpi City,2016-08-01,2016-09-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.56389767,0.2916225,0.14447987
+PH050506000,Legazpi City,2016-09-01,2016-10-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.2667701,0.6282727,0.10495719
+PH050506000,Legazpi City,2016-10-01,2016-11-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.30453435,0.5825111,0.11295449
+PH050506000,Legazpi City,2016-11-01,2016-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.18557881,0.733738,0.08068315
+PH050506000,Legazpi City,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.23903948,0.65980595,0.101154566
+PH050506000,Legazpi City,2017-01-01,2017-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5489376,0.3724427,0.07861967
+PH050506000,Legazpi City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6685523,0.26850796,0.06293982
+PH050506000,Legazpi City,2017-03-01,2017-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.66470104,0.29314175,0.042157225
+PH050506000,Legazpi City,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.68815607,0.24926765,0.0625763
+PH050506000,Legazpi City,2017-05-01,2017-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.63996947,0.27103847,0.08899205
+PH050506000,Legazpi City,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5579128,0.34581092,0.09627629
+PH050506000,Legazpi City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.25673708,0.4059376,0.3373253
+PH050506000,Legazpi City,2017-08-01,2017-09-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.2182904,0.5595268,0.22218284
+PH050506000,Legazpi City,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.20019427,0.7166032,0.08320257
+PH050506000,Legazpi City,2017-10-01,2017-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5581049,0.39163968,0.050255373
+PH050506000,Legazpi City,2017-11-01,2017-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.3772293,0.5744239,0.048346784
+PH050506000,Legazpi City,2017-12-01,2018-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.269082,0.6453112,0.08560677
+PH050506000,Legazpi City,2018-01-01,2018-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5094045,0.40998432,0.080611244
+PH050506000,Legazpi City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6633486,0.30169958,0.03495179
+PH050506000,Legazpi City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6514057,0.32743838,0.0211559
+PH050506000,Legazpi City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.79442585,0.18034779,0.025226306
+PH050506000,Legazpi City,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.66265476,0.2902683,0.04707699
+PH050506000,Legazpi City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6185212,0.3510973,0.030381516
+PH050506000,Legazpi City,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.56210333,0.36190125,0.0759954
+PH050506000,Legazpi City,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.50848484,0.44384483,0.047670327
+PH050506000,Legazpi City,2018-09-01,2018-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6100923,0.3299631,0.059944615
+PH050506000,Legazpi City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.46725455,0.50925595,0.023489496
+PH050506000,Legazpi City,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.3938493,0.5650519,0.041098762
+PH050506000,Legazpi City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.34271523,0.5281491,0.12913562
+PH050506000,Legazpi City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.41520873,0.512878,0.07191329
+PH050506000,Legazpi City,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.45232055,0.5189304,0.028749077
+PH050506000,Legazpi City,2019-03-01,2019-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.4827244,0.5009241,0.016351502
+PH050506000,Legazpi City,2019-04-01,2019-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7441626,0.17089604,0.08494134
+PH050506000,Legazpi City,2019-05-01,2019-06-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.5262453,0.30475494,0.16899978
+PH050506000,Legazpi City,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.33536035,0.3942424,0.27039728
+PH050506000,Legazpi City,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.15726255,0.3166304,0.5261071
+PH050506000,Legazpi City,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.12151614,0.33575192,0.54273194
+PH050506000,Legazpi City,2019-09-01,2019-10-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.2124339,0.5676193,0.21994673
+PH050506000,Legazpi City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24850266,0.7070407,0.04445665
+PH050506000,Legazpi City,2019-11-01,2019-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.29341087,0.5995485,0.10704061
+PH050506000,Legazpi City,2019-12-01,2020-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.37748277,0.5325773,0.08993998
+PH050506000,Legazpi City,2020-01-01,2020-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.43595695,0.4919297,0.072113276
+PH050506000,Legazpi City,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6111739,0.36063638,0.028189668
+PH050506000,Legazpi City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.64631104,0.30370465,0.049984332
+PH050506000,Legazpi City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8234686,0.12918177,0.047349658
+PH050506000,Legazpi City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6940759,0.17743811,0.12848601
+PH050506000,Legazpi City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5644238,0.22879222,0.20678392
+PH050506000,Legazpi City,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.49157625,0.26983246,0.23859128
+PH050506000,Legazpi City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.62541115,0.251835,0.12275385
+PH050506000,Legazpi City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.61937714,0.31004533,0.07057755
+PH050506000,Legazpi City,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6422148,0.3272731,0.030512165
+PH050506000,Legazpi City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.32769805,0.61532575,0.056976154
+PH050506000,Legazpi City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5414103,0.38705692,0.0715328
+PH050506000,Legazpi City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.81684375,0.13156272,0.051593527
+PH050506000,Legazpi City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8056075,0.1529793,0.041413236
+PH050506000,Legazpi City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7708075,0.20544551,0.023746928
+PH050506000,Legazpi City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7934181,0.17085542,0.0357265
+PH050506000,Legazpi City,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.68056685,0.26534316,0.054089952
+PH050506000,Legazpi City,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6309846,0.31263968,0.056375664
+PH050506000,Legazpi City,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5726277,0.34779936,0.079572864
+PH050506000,Legazpi City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5790339,0.38839254,0.032573555
+PH050506000,Legazpi City,2021-09-01,2021-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6011196,0.35531896,0.043561436
+PH050506000,Legazpi City,2021-10-01,2021-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5469645,0.40761322,0.04542226
+PH050506000,Legazpi City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.49855632,0.44858348,0.052860245
+PH050506000,Legazpi City,2021-12-01,2022-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.57349056,0.40087608,0.025633352
+PH050506000,Legazpi City,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.59448355,0.36244592,0.043070555
+PH050506000,Legazpi City,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6352517,0.324344,0.040404253
+PH050506000,Legazpi City,2022-03-01,2022-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8082526,0.15551803,0.036229335
+PH050506000,Legazpi City,2022-04-01,2022-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6664189,0.2429419,0.09063923
+PH050506000,Legazpi City,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.53168476,0.41377202,0.054543205
+PH050506000,Legazpi City,2022-06-01,2022-07-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.41438037,0.51897895,0.06664067
+PH050506000,Legazpi City,2022-07-01,2022-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.44861552,0.38267273,0.1687118
+PH050506000,Legazpi City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.647973,0.32195762,0.03006936
+PH050506000,Legazpi City,2022-09-01,2022-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.46944392,0.4880185,0.042537507
+PH050506000,Legazpi City,2022-10-01,2022-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.49151236,0.48993903,0.018548561
+PH050506000,Legazpi City,2022-11-01,2022-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5993982,0.37113237,0.029469436
+PH072230000,Mandaue City,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.62906253,0.1650236,0.2059139
+PH072230000,Mandaue City,2016-05-01,2016-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.656414,0.10637113,0.23721497
+PH072230000,Mandaue City,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.53032655,0.1334505,0.33622298
+PH072230000,Mandaue City,2016-07-01,2016-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.27018175,0.24504998,0.48476824
+PH072230000,Mandaue City,2016-08-01,2016-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.32565176,0.21917064,0.45517755
+PH072230000,Mandaue City,2016-09-01,2016-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.18631603,0.14853299,0.665151
+PH072230000,Mandaue City,2016-10-01,2016-11-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.2188131,0.37529498,0.40589187
+PH072230000,Mandaue City,2016-11-01,2016-12-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.0472038,0.60056615,0.35223004
+PH072230000,Mandaue City,2016-12-01,2017-01-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.08559815,0.73082775,0.18357414
+PH072230000,Mandaue City,2017-01-01,2017-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.43302545,0.47330758,0.09366696
+PH072230000,Mandaue City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.16059494,0.6470251,0.19237998
+PH072230000,Mandaue City,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5055039,0.38370088,0.11079524
+PH072230000,Mandaue City,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.68129647,0.17584859,0.14285491
+PH072230000,Mandaue City,2017-05-01,2017-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.63540804,0.27734536,0.087246604
+PH072230000,Mandaue City,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.62265086,0.31249914,0.06484997
+PH072230000,Mandaue City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.39616072,0.26872247,0.33511686
+PH072230000,Mandaue City,2017-08-01,2017-09-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.3053269,0.35798988,0.33668315
+PH072230000,Mandaue City,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.32885793,0.43448958,0.23665245
+PH072230000,Mandaue City,2017-10-01,2017-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.54221785,0.41098556,0.046796568
+PH072230000,Mandaue City,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.4905357,0.4681539,0.0413104
+PH072230000,Mandaue City,2017-12-01,2018-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5423444,0.4271277,0.030527957
+PH072230000,Mandaue City,2018-01-01,2018-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7582585,0.18181975,0.05992172
+PH072230000,Mandaue City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.64899206,0.30390966,0.04709828
+PH072230000,Mandaue City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.77248013,0.21469136,0.012828486
+PH072230000,Mandaue City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8628636,0.10658848,0.030547936
+PH072230000,Mandaue City,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7597532,0.14076509,0.09948167
+PH072230000,Mandaue City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5547819,0.27999714,0.16522096
+PH072230000,Mandaue City,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.27517605,0.38382193,0.34100196
+PH072230000,Mandaue City,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.34012565,0.3926287,0.26724562
+PH072230000,Mandaue City,2018-09-01,2018-10-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.24748941,0.31834742,0.43416315
+PH072230000,Mandaue City,2018-10-01,2018-11-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.23532018,0.57693905,0.18774077
+PH072230000,Mandaue City,2018-11-01,2018-12-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.28469735,0.5129408,0.20236179
+PH072230000,Mandaue City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.21653756,0.42777112,0.35569134
+PH072230000,Mandaue City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.3853116,0.44151676,0.17317165
+PH072230000,Mandaue City,2019-02-01,2019-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.51448756,0.3877161,0.09779636
+PH072230000,Mandaue City,2019-03-01,2019-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.651076,0.25917438,0.08974962
+PH072230000,Mandaue City,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6526099,0.13416477,0.21322533
+PH072230000,Mandaue City,2019-05-01,2019-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.65486574,0.19121784,0.15391643
+PH072230000,Mandaue City,2019-06-01,2019-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6490232,0.12864868,0.22232813
+PH072230000,Mandaue City,2019-07-01,2019-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.29594886,0.20893942,0.49511173
+PH072230000,Mandaue City,2019-08-01,2019-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.26905993,0.18400589,0.5469342
+PH072230000,Mandaue City,2019-09-01,2019-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.19254372,0.23647761,0.5709787
+PH072230000,Mandaue City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1821802,0.53532916,0.2824906
+PH072230000,Mandaue City,2019-11-01,2019-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1952969,0.6370391,0.16766399
+PH072230000,Mandaue City,2019-12-01,2020-01-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.23905778,0.43167278,0.32926947
+PH072230000,Mandaue City,2020-01-01,2020-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.3578234,0.5370416,0.10513501
+PH072230000,Mandaue City,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.420671,0.3555625,0.22376646
+PH072230000,Mandaue City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6471296,0.2413072,0.11156323
+PH072230000,Mandaue City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.56876355,0.18709944,0.244137
+PH072230000,Mandaue City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.79328215,0.09334256,0.11337534
+PH072230000,Mandaue City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7016734,0.09674719,0.20157936
+PH072230000,Mandaue City,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.70369136,0.11608642,0.18022227
+PH072230000,Mandaue City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7750324,0.12991312,0.09505449
+PH072230000,Mandaue City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.83822256,0.095926516,0.06585096
+PH072230000,Mandaue City,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.81333184,0.15498306,0.03168507
+PH072230000,Mandaue City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.75971866,0.20734394,0.032937426
+PH072230000,Mandaue City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6713198,0.28094238,0.047737848
+PH072230000,Mandaue City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8359159,0.14659107,0.017493015
+PH072230000,Mandaue City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.81902826,0.15554595,0.025425734
+PH072230000,Mandaue City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8544378,0.13690189,0.008660283
+PH072230000,Mandaue City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.81322724,0.15741114,0.029361641
+PH072230000,Mandaue City,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8366612,0.13231006,0.031028762
+PH072230000,Mandaue City,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.71982473,0.21542808,0.064747125
+PH072230000,Mandaue City,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6888553,0.2540127,0.057132073
+PH072230000,Mandaue City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6738117,0.29219848,0.033989854
+PH072230000,Mandaue City,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7886382,0.18264227,0.028719502
+PH072230000,Mandaue City,2021-10-01,2021-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.64437735,0.31214276,0.043479864
+PH072230000,Mandaue City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6356504,0.34042767,0.023921981
+PH072230000,Mandaue City,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7022126,0.2761133,0.021674136
+PH072230000,Mandaue City,2022-01-01,2022-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7900714,0.1874764,0.022452185
+PH072230000,Mandaue City,2022-02-01,2022-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.79741096,0.16597855,0.03661046
+PH072230000,Mandaue City,2022-03-01,2022-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7240861,0.2084022,0.067511655
+PH072230000,Mandaue City,2022-04-01,2022-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5009205,0.40475354,0.09432595
+PH072230000,Mandaue City,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.42883348,0.45504633,0.11612019
+PH072230000,Mandaue City,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.27891603,0.5220939,0.19899009
+PH072230000,Mandaue City,2022-07-01,2022-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.22142595,0.47439933,0.3041747
+PH072230000,Mandaue City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.42045847,0.4750348,0.10450677
+PH072230000,Mandaue City,2022-09-01,2022-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.45669696,0.45656946,0.08673353
+PH072230000,Mandaue City,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.37176344,0.5547288,0.07350776
+PH072230000,Mandaue City,2022-11-01,2022-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.38819006,0.46445966,0.14735019
+PH034919000,Palayan City,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5148202,0.4053748,0.079805
+PH034919000,Palayan City,2016-05-01,2016-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.38072187,0.37148705,0.24779108
+PH034919000,Palayan City,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.16991456,0.5786018,0.25148365
+PH034919000,Palayan City,2016-07-01,2016-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.13208708,0.59416527,0.27374768
+PH034919000,Palayan City,2016-08-01,2016-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.04921015,0.76532334,0.18546648
+PH034919000,Palayan City,2016-09-01,2016-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.020580092,0.60574216,0.37367776
+PH034919000,Palayan City,2016-10-01,2016-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.035763614,0.856577,0.107659444
+PH034919000,Palayan City,2016-11-01,2016-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.118651904,0.8431856,0.03816247
+PH034919000,Palayan City,2016-12-01,2017-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.1412427,0.76384485,0.09491251
+PH034919000,Palayan City,2017-01-01,2017-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.49064228,0.41658315,0.09277458
+PH034919000,Palayan City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.48266685,0.48395434,0.033378854
+PH034919000,Palayan City,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5871214,0.39304247,0.019836118
+PH034919000,Palayan City,2017-04-01,2017-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7166787,0.23533514,0.04798618
+PH034919000,Palayan City,2017-05-01,2017-06-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.3820815,0.4592969,0.15862153
+PH034919000,Palayan City,2017-06-01,2017-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.45237756,0.37085915,0.17676325
+PH034919000,Palayan City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2994597,0.4405695,0.25997084
+PH034919000,Palayan City,2017-08-01,2017-09-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.23988475,0.5641841,0.19593114
+PH034919000,Palayan City,2017-09-01,2017-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.10630313,0.6519651,0.24173178
+PH034919000,Palayan City,2017-10-01,2017-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.2870118,0.6467229,0.06626525
+PH034919000,Palayan City,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.31714484,0.61847824,0.06437693
+PH034919000,Palayan City,2017-12-01,2018-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.44048935,0.50492775,0.05458287
+PH034919000,Palayan City,2018-01-01,2018-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.58163726,0.3742893,0.04407342
+PH034919000,Palayan City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.4547485,0.518089,0.027162505
+PH034919000,Palayan City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7057655,0.2745556,0.019678934
+PH034919000,Palayan City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.72347623,0.230671,0.04585277
+PH034919000,Palayan City,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.582167,0.26719633,0.15063663
+PH034919000,Palayan City,2018-06-01,2018-07-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.6199324,0.2190015,0.16106609
+PH034919000,Palayan City,2018-07-01,2018-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.28702548,0.35740113,0.35557336
+PH034919000,Palayan City,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.07124051,0.5654157,0.3633438
+PH034919000,Palayan City,2018-09-01,2018-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.07987242,0.61100835,0.30911922
+PH034919000,Palayan City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.1964645,0.6915114,0.11202408
+PH034919000,Palayan City,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.16172034,0.8108315,0.027448144
+PH034919000,Palayan City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.25102574,0.61097246,0.13800178
+PH034919000,Palayan City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5196815,0.40293598,0.07738246
+PH034919000,Palayan City,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.4348344,0.52300453,0.042161077
+PH034919000,Palayan City,2019-03-01,2019-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.65787125,0.31275636,0.029372327
+PH034919000,Palayan City,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6953145,0.20380346,0.10088205
+PH034919000,Palayan City,2019-05-01,2019-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.47157887,0.18451788,0.3439033
+PH034919000,Palayan City,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.35665682,0.31764716,0.32569605
+PH034919000,Palayan City,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.07560179,0.48927128,0.43512693
+PH034919000,Palayan City,2019-08-01,2019-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.028505638,0.3520452,0.61944914
+PH034919000,Palayan City,2019-09-01,2019-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.041380238,0.31349495,0.64512485
+PH034919000,Palayan City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.11499677,0.7738292,0.111173995
+PH034919000,Palayan City,2019-11-01,2019-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.23514783,0.5640184,0.20083374
+PH034919000,Palayan City,2019-12-01,2020-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.32438806,0.44346482,0.23214716
+PH034919000,Palayan City,2020-01-01,2020-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.53558457,0.38279423,0.081621185
+PH034919000,Palayan City,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.40143237,0.5498357,0.048731945
+PH034919000,Palayan City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6263488,0.33506343,0.03858775
+PH034919000,Palayan City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5707003,0.25761357,0.17168614
+PH034919000,Palayan City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.41424352,0.26787454,0.3178819
+PH034919000,Palayan City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.26326004,0.43557057,0.30116946
+PH034919000,Palayan City,2020-07-01,2020-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.20446119,0.38949174,0.40604708
+PH034919000,Palayan City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.15528318,0.41734913,0.4273677
+PH034919000,Palayan City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.07199924,0.5355788,0.39242196
+PH034919000,Palayan City,2020-10-01,2020-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.19110799,0.54482,0.26407203
+PH034919000,Palayan City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.36337462,0.5158713,0.1207541
+PH034919000,Palayan City,2020-12-01,2021-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.17448314,0.7427013,0.082815565
+PH034919000,Palayan City,2021-01-01,2021-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.37765777,0.5348183,0.08752396
+PH034919000,Palayan City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.51498425,0.42983246,0.0551833
+PH034919000,Palayan City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5354132,0.4326263,0.031960502
+PH034919000,Palayan City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5366809,0.42966285,0.03365627
+PH034919000,Palayan City,2021-05-01,2021-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.55100524,0.37125945,0.07773532
+PH034919000,Palayan City,2021-06-01,2021-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5148474,0.3775576,0.107595
+PH034919000,Palayan City,2021-07-01,2021-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.048409376,0.58652294,0.3650677
+PH034919000,Palayan City,2021-08-01,2021-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.019501012,0.28798664,0.6925124
+PH034919000,Palayan City,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.031386513,0.24087535,0.7277381
+PH034919000,Palayan City,2021-10-01,2021-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.13031603,0.749164,0.12051997
+PH034919000,Palayan City,2021-11-01,2021-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.3164601,0.5745109,0.10902904
+PH034919000,Palayan City,2021-12-01,2022-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.41117105,0.48041412,0.10841484
+PH034919000,Palayan City,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.43661323,0.44564813,0.11773858
+PH034919000,Palayan City,2022-02-01,2022-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.47753984,0.46186998,0.060590215
+PH034919000,Palayan City,2022-03-01,2022-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.46227986,0.39328232,0.14443779
+PH034919000,Palayan City,2022-04-01,2022-05-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.34750488,0.43107006,0.2214251
+PH034919000,Palayan City,2022-05-01,2022-06-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.11717714,0.51878715,0.36403573
+PH034919000,Palayan City,2022-06-01,2022-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.02398261,0.25620517,0.7198122
+PH034919000,Palayan City,2022-07-01,2022-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.010732031,0.19438188,0.7948861
+PH034919000,Palayan City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.015568152,0.22158761,0.76284426
+PH034919000,Palayan City,2022-09-01,2022-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.024314873,0.35893217,0.6167529
+PH034919000,Palayan City,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.056267187,0.82150906,0.12222375
+PH034919000,Palayan City,2022-11-01,2022-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.1625004,0.73613864,0.10136096
+PH083747000,Tacloban City,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.686839,0.2734393,0.039721783
+PH083747000,Tacloban City,2016-05-01,2016-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5891293,0.232599,0.1782717
+PH083747000,Tacloban City,2016-06-01,2016-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.36345404,0.31290117,0.32364476
+PH083747000,Tacloban City,2016-07-01,2016-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.519216,0.19627519,0.28450882
+PH083747000,Tacloban City,2016-08-01,2016-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6370894,0.22311334,0.13979729
+PH083747000,Tacloban City,2016-09-01,2016-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.59503615,0.21938068,0.18558319
+PH083747000,Tacloban City,2016-10-01,2016-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.50886524,0.24801253,0.24312223
+PH083747000,Tacloban City,2016-11-01,2016-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.43151444,0.2425825,0.32590303
+PH083747000,Tacloban City,2016-12-01,2017-01-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.5862083,0.3549966,0.058795143
+PH083747000,Tacloban City,2017-01-01,2017-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.49319178,0.4039725,0.102835715
+PH083747000,Tacloban City,2017-02-01,2017-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.37137237,0.47090757,0.15772006
+PH083747000,Tacloban City,2017-03-01,2017-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.4898617,0.38795334,0.12218499
+PH083747000,Tacloban City,2017-04-01,2017-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.56432974,0.17789565,0.2577746
+PH083747000,Tacloban City,2017-05-01,2017-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.38188943,0.36804342,0.25006714
+PH083747000,Tacloban City,2017-06-01,2017-07-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.15208022,0.6323322,0.2155876
+PH083747000,Tacloban City,2017-07-01,2017-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.12617236,0.5176484,0.35617924
+PH083747000,Tacloban City,2017-08-01,2017-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14744042,0.47085792,0.38170165
+PH083747000,Tacloban City,2017-09-01,2017-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.15355542,0.46734297,0.37910163
+PH083747000,Tacloban City,2017-10-01,2017-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14356862,0.513455,0.34297636
+PH083747000,Tacloban City,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.13582811,0.65208703,0.21208487
+PH083747000,Tacloban City,2017-12-01,2018-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.18917999,0.38746318,0.42335677
+PH083747000,Tacloban City,2018-01-01,2018-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.36176705,0.46679538,0.17143758
+PH083747000,Tacloban City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.49223796,0.37415802,0.13360402
+PH083747000,Tacloban City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7014694,0.26211992,0.036410622
+PH083747000,Tacloban City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7475932,0.16636382,0.08604299
+PH083747000,Tacloban City,2018-05-01,2018-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.62115955,0.29702482,0.08181567
+PH083747000,Tacloban City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14298888,0.69652504,0.16048603
+PH083747000,Tacloban City,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.19702056,0.6478396,0.15513985
+PH083747000,Tacloban City,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.36354947,0.5915529,0.044897623
+PH083747000,Tacloban City,2018-09-01,2018-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.34127042,0.53613025,0.12259933
+PH083747000,Tacloban City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.08441454,0.6483794,0.2672061
+PH083747000,Tacloban City,2018-11-01,2018-12-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.06958841,0.36996725,0.56044436
+PH083747000,Tacloban City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.11542642,0.56925625,0.31531736
+PH083747000,Tacloban City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14926834,0.46841043,0.38232118
+PH083747000,Tacloban City,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.30700806,0.6090511,0.08394082
+PH083747000,Tacloban City,2019-03-01,2019-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.52136856,0.42158064,0.057050798
+PH083747000,Tacloban City,2019-04-01,2019-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.588267,0.22115457,0.19057842
+PH083747000,Tacloban City,2019-05-01,2019-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.44239855,0.16583739,0.39176404
+PH083747000,Tacloban City,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.12516643,0.26865217,0.6061814
+PH083747000,Tacloban City,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.053512342,0.17714608,0.7693415
+PH083747000,Tacloban City,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.026930809,0.16674457,0.80632466
+PH083747000,Tacloban City,2019-09-01,2019-10-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.022178646,0.60006243,0.37775895
+PH083747000,Tacloban City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.019721083,0.2676448,0.71263415
+PH083747000,Tacloban City,2019-11-01,2019-12-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.027356256,0.55321234,0.41943145
+PH083747000,Tacloban City,2019-12-01,2020-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.043296948,0.31741032,0.6392927
+PH083747000,Tacloban City,2020-01-01,2020-02-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.25047484,0.54619884,0.20332631
+PH083747000,Tacloban City,2020-02-01,2020-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.35180348,0.33737072,0.31082577
+PH083747000,Tacloban City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.42245483,0.28701362,0.29053152
+PH083747000,Tacloban City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.64805853,0.16454703,0.18739443
+PH083747000,Tacloban City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.62866735,0.15104255,0.22029005
+PH083747000,Tacloban City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.21989028,0.26982766,0.51028204
+PH083747000,Tacloban City,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.3472906,0.20358546,0.44912386
+PH083747000,Tacloban City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5130628,0.24016051,0.24677674
+PH083747000,Tacloban City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.53418165,0.31806004,0.14775828
+PH083747000,Tacloban City,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5793128,0.30112338,0.119563855
+PH083747000,Tacloban City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5046703,0.31638467,0.17894498
+PH083747000,Tacloban City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.27366567,0.47338775,0.25294662
+PH083747000,Tacloban City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6354294,0.2768318,0.08773886
+PH083747000,Tacloban City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.71071666,0.22770591,0.061577447
+PH083747000,Tacloban City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.88251936,0.09754495,0.019935653
+PH083747000,Tacloban City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7921098,0.17804256,0.029847672
+PH083747000,Tacloban City,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.76857847,0.17825903,0.0531625
+PH083747000,Tacloban City,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.54012674,0.3912777,0.06859557
+PH083747000,Tacloban City,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.33980063,0.6215853,0.038614094
+PH083747000,Tacloban City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.63632584,0.31622458,0.047449593
+PH083747000,Tacloban City,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.47145572,0.41395244,0.11459188
+PH083747000,Tacloban City,2021-10-01,2021-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5162158,0.39134258,0.09244164
+PH083747000,Tacloban City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.44536456,0.4393059,0.1153295
+PH083747000,Tacloban City,2021-12-01,2022-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7626664,0.18545574,0.051877853
+PH083747000,Tacloban City,2022-01-01,2022-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.63172656,0.33490995,0.033363514
+PH083747000,Tacloban City,2022-02-01,2022-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.58846086,0.36750633,0.04403284
+PH083747000,Tacloban City,2022-03-01,2022-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8035181,0.14879674,0.047685094
+PH083747000,Tacloban City,2022-04-01,2022-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.6320412,0.3012964,0.066662386
+PH083747000,Tacloban City,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.59840035,0.34930137,0.052298274
+PH083747000,Tacloban City,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.28130904,0.6356205,0.08307053
+PH083747000,Tacloban City,2022-07-01,2022-08-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.24831891,0.61748624,0.13419484
+PH083747000,Tacloban City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.4645054,0.4565478,0.07894684
+PH083747000,Tacloban City,2022-09-01,2022-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2680019,0.66874844,0.06324967
+PH083747000,Tacloban City,2022-10-01,2022-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.15909906,0.622624,0.21827696
+PH083747000,Tacloban City,2022-11-01,2022-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14858313,0.51768464,0.33373222
+PH097332000,Zamboanga City,2016-04-01,2016-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.63807106,0.24843784,0.11349109
+PH097332000,Zamboanga City,2016-05-01,2016-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.3321791,0.23149784,0.43632308
+PH097332000,Zamboanga City,2016-06-01,2016-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.09999164,0.09033882,0.80966955
+PH097332000,Zamboanga City,2016-07-01,2016-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.06896742,0.08999305,0.84103954
+PH097332000,Zamboanga City,2016-08-01,2016-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.07799123,0.16981408,0.75219464
+PH097332000,Zamboanga City,2016-09-01,2016-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.23527218,0.40576088,0.35896695
+PH097332000,Zamboanga City,2016-10-01,2016-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.2189747,0.6227575,0.1582678
+PH097332000,Zamboanga City,2016-11-01,2016-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.35552713,0.5649306,0.079542235
+PH097332000,Zamboanga City,2016-12-01,2017-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.29331127,0.5950956,0.11159311
+PH097332000,Zamboanga City,2017-01-01,2017-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.4521843,0.5065252,0.04129051
+PH097332000,Zamboanga City,2017-02-01,2017-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.52069753,0.45070004,0.028602425
+PH097332000,Zamboanga City,2017-03-01,2017-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.66464853,0.29874462,0.036606908
+PH097332000,Zamboanga City,2017-04-01,2017-05-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.8015345,0.18161798,0.016847573
+PH097332000,Zamboanga City,2017-05-01,2017-06-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.5785678,0.30034482,0.12108736
+PH097332000,Zamboanga City,2017-06-01,2017-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24103269,0.48885483,0.27011248
+PH097332000,Zamboanga City,2017-07-01,2017-08-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.16293138,0.555984,0.2810846
+PH097332000,Zamboanga City,2017-08-01,2017-09-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.2007989,0.5278113,0.2713898
+PH097332000,Zamboanga City,2017-09-01,2017-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.39743656,0.49233937,0.11022405
+PH097332000,Zamboanga City,2017-10-01,2017-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.43302464,0.5114814,0.05549394
+PH097332000,Zamboanga City,2017-11-01,2017-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5458818,0.40466672,0.049451496
+PH097332000,Zamboanga City,2017-12-01,2018-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5337854,0.42251864,0.043695953
+PH097332000,Zamboanga City,2018-01-01,2018-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.84485257,0.14500897,0.010138496
+PH097332000,Zamboanga City,2018-02-01,2018-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8246299,0.15640087,0.018969173
+PH097332000,Zamboanga City,2018-03-01,2018-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8298976,0.16358714,0.0065152855
+PH097332000,Zamboanga City,2018-04-01,2018-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.69458514,0.25185505,0.053559862
+PH097332000,Zamboanga City,2018-05-01,2018-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.56549776,0.32406184,0.110440366
+PH097332000,Zamboanga City,2018-06-01,2018-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.39131215,0.41776457,0.19092327
+PH097332000,Zamboanga City,2018-07-01,2018-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.26253167,0.5530551,0.18441322
+PH097332000,Zamboanga City,2018-08-01,2018-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.19020359,0.40170857,0.4080878
+PH097332000,Zamboanga City,2018-09-01,2018-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,2,Medium,High,0.27607408,0.24674551,0.4771804
+PH097332000,Zamboanga City,2018-10-01,2018-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.33181092,0.49256516,0.17562391
+PH097332000,Zamboanga City,2018-11-01,2018-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.56725067,0.3189422,0.11380713
+PH097332000,Zamboanga City,2018-12-01,2019-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.39981347,0.49472752,0.10545902
+PH097332000,Zamboanga City,2019-01-01,2019-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.43848634,0.48428553,0.0772281
+PH097332000,Zamboanga City,2019-02-01,2019-03-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.36735958,0.5318684,0.10077204
+PH097332000,Zamboanga City,2019-03-01,2019-04-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.5290112,0.3653346,0.10565417
+PH097332000,Zamboanga City,2019-04-01,2019-05-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.6313582,0.18873738,0.17990439
+PH097332000,Zamboanga City,2019-05-01,2019-06-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.18434627,0.4393255,0.37632823
+PH097332000,Zamboanga City,2019-06-01,2019-07-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.021653878,0.25833973,0.7200064
+PH097332000,Zamboanga City,2019-07-01,2019-08-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.018645247,0.094415635,0.8869391
+PH097332000,Zamboanga City,2019-08-01,2019-09-01,High,XGBoost_Tuned,standard_multiclass,2,2,High,High,0.08064581,0.20354639,0.7158078
+PH097332000,Zamboanga City,2019-09-01,2019-10-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.13415927,0.49190128,0.37393942
+PH097332000,Zamboanga City,2019-10-01,2019-11-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.06717879,0.75195706,0.18086414
+PH097332000,Zamboanga City,2019-11-01,2019-12-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.19329034,0.683073,0.12363667
+PH097332000,Zamboanga City,2019-12-01,2020-01-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.25763023,0.5833887,0.1589811
+PH097332000,Zamboanga City,2020-01-01,2020-02-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.28401655,0.67472506,0.04125841
+PH097332000,Zamboanga City,2020-02-01,2020-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5534049,0.41160747,0.034987584
+PH097332000,Zamboanga City,2020-03-01,2020-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8500412,0.10646872,0.043490067
+PH097332000,Zamboanga City,2020-04-01,2020-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7724065,0.15763071,0.06996278
+PH097332000,Zamboanga City,2020-05-01,2020-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.7030833,0.0989552,0.19796155
+PH097332000,Zamboanga City,2020-06-01,2020-07-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.42052257,0.1288753,0.4506021
+PH097332000,Zamboanga City,2020-07-01,2020-08-01,Low,XGBoost_Tuned,standard_multiclass,0,2,Low,High,0.33215412,0.17207998,0.4957659
+PH097332000,Zamboanga City,2020-08-01,2020-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5765431,0.14720723,0.2762497
+PH097332000,Zamboanga City,2020-09-01,2020-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.58771324,0.2171205,0.19516625
+PH097332000,Zamboanga City,2020-10-01,2020-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5581271,0.37010777,0.07176515
+PH097332000,Zamboanga City,2020-11-01,2020-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.74951667,0.21705735,0.033425953
+PH097332000,Zamboanga City,2020-12-01,2021-01-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.75126094,0.22214101,0.026598034
+PH097332000,Zamboanga City,2021-01-01,2021-02-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.85340744,0.13436201,0.012230537
+PH097332000,Zamboanga City,2021-02-01,2021-03-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8802983,0.10939912,0.010302615
+PH097332000,Zamboanga City,2021-03-01,2021-04-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.8794275,0.11485543,0.0057171267
+PH097332000,Zamboanga City,2021-04-01,2021-05-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.91516006,0.07713663,0.0077032526
+PH097332000,Zamboanga City,2021-05-01,2021-06-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.794042,0.18743485,0.018523155
+PH097332000,Zamboanga City,2021-06-01,2021-07-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5591775,0.2712705,0.169552
+PH097332000,Zamboanga City,2021-07-01,2021-08-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.4749448,0.32632416,0.198731
+PH097332000,Zamboanga City,2021-08-01,2021-09-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.5499936,0.3369602,0.11304626
+PH097332000,Zamboanga City,2021-09-01,2021-10-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.60510933,0.2846676,0.11022309
+PH097332000,Zamboanga City,2021-10-01,2021-11-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.48580587,0.41798982,0.09620428
+PH097332000,Zamboanga City,2021-11-01,2021-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.6642713,0.22390085,0.111827865
+PH097332000,Zamboanga City,2021-12-01,2022-01-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.67261076,0.25427002,0.073119275
+PH097332000,Zamboanga City,2022-01-01,2022-02-01,Medium,XGBoost_Tuned,standard_multiclass,1,0,Medium,Low,0.7996519,0.18399762,0.016350476
+PH097332000,Zamboanga City,2022-02-01,2022-03-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.73330027,0.22553572,0.041164063
+PH097332000,Zamboanga City,2022-03-01,2022-04-01,High,XGBoost_Tuned,standard_multiclass,2,0,High,Low,0.66181517,0.27197567,0.06620917
+PH097332000,Zamboanga City,2022-04-01,2022-05-01,High,XGBoost_Tuned,standard_multiclass,2,1,High,Medium,0.36952084,0.45756248,0.1729167
+PH097332000,Zamboanga City,2022-05-01,2022-06-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.26589486,0.513626,0.22047918
+PH097332000,Zamboanga City,2022-06-01,2022-07-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.14383967,0.63953674,0.21662353
+PH097332000,Zamboanga City,2022-07-01,2022-08-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.15140437,0.6245359,0.22405975
+PH097332000,Zamboanga City,2022-08-01,2022-09-01,Medium,XGBoost_Tuned,standard_multiclass,1,1,Medium,Medium,0.24572693,0.4733022,0.2809709
+PH097332000,Zamboanga City,2022-09-01,2022-10-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.24889371,0.6794109,0.07169537
+PH097332000,Zamboanga City,2022-10-01,2022-11-01,Low,XGBoost_Tuned,standard_multiclass,0,1,Low,Medium,0.4087567,0.5611956,0.030047683
+PH097332000,Zamboanga City,2022-11-01,2022-12-01,Low,XGBoost_Tuned,standard_multiclass,0,0,Low,Low,0.50494224,0.45486274,0.040194992

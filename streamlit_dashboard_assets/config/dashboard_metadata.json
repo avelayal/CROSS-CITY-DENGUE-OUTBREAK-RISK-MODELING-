@@ -1,0 +1,35 @@
+{
+    "project_title": "Explainable Cross-City Dengue Outbreak Risk Dashboard",
+    "dataset": "Dataset B integrated 2016-2022",
+    "modeling_unit": "city-month",
+    "prediction_horizon": "One-month-ahead prediction: features from month t predict dengue risk in month t+1",
+    "target_variable": "next_month_risk_level",
+    "risk_classes": {
+        "Low": "Below city-specific 50th percentile of monthly dengue cases",
+        "Medium": "Between city-specific 50th and 90th percentile of monthly dengue cases",
+        "High": "Above city-specific 90th percentile of monthly dengue cases"
+    },
+    "standard_model": {
+        "name": "XGBoost_Tuned",
+        "purpose": "Main multiclass Low/Medium/High risk classification",
+        "feature_set": "C_focused_integrated",
+        "mean_loco_accuracy": 0.625,
+        "mean_loco_macro_f1": 0.5622178749902458,
+        "mean_loco_weighted_f1": 0.6244445926688428,
+        "mean_loco_high_recall": 0.5428240740740741,
+        "mean_loco_high_precision": 0.39269430920292986
+    },
+    "alert_model": {
+        "name": "LightGBM_Tuned",
+        "purpose": "Sensitivity-oriented High-risk alert",
+        "feature_set": "A_all_no_year",
+        "high_alert_threshold": 0.125,
+        "mean_loco_accuracy": 0.603125,
+        "mean_loco_macro_f1": 0.5568173745146107,
+        "mean_loco_weighted_f1": 0.6048142867104359,
+        "mean_loco_high_recall": 0.7291666666666666,
+        "mean_loco_high_precision": 0.35065140400869715
+    },
+    "dashboard_note": "The High-risk alert is a decision-support signal, not a confirmed outbreak declaration.",
+    "interpretability_note": "SHAP explains model behavior and predictive contribution, not causal effects."
+}
